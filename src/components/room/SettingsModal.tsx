@@ -13,6 +13,9 @@ import {
   ChevronUp,
   User,
   Activity,
+  Clock,
+  Layers,
+  Video,
 } from "lucide-react";
 import { soundEngine, type AudioVolumes } from "@/lib/audio/sfx";
 
@@ -20,10 +23,16 @@ interface SettingsModalProps {
   volumes: AudioVolumes;
   sweatMode: boolean;
   showSyncDebug: boolean;
+  showExtraOverlays: boolean;
+  syncOffsetMs: number;
+  selectedSongTitle?: string | null;
   nickname: string;
   onUpdateVolumes: (patch: Partial<AudioVolumes>) => void;
   onToggleSweatMode: () => void;
   onToggleSyncDebug: () => void;
+  onToggleExtraOverlays: () => void;
+  onChangeSyncOffsetMs: (ms: number) => void;
+  onOpenReplaceVideo?: () => void;
   onUpdateNickname: (name: string) => void;
   onRescanSongs: () => void;
   onPickLocalVideo: (file: File) => void;
@@ -35,10 +44,16 @@ export function SettingsModal({
   volumes,
   sweatMode,
   showSyncDebug,
+  showExtraOverlays,
+  syncOffsetMs,
+  selectedSongTitle,
   nickname,
   onUpdateVolumes,
   onToggleSweatMode,
   onToggleSyncDebug,
+  onToggleExtraOverlays,
+  onChangeSyncOffsetMs,
+  onOpenReplaceVideo,
   onUpdateNickname,
   onRescanSongs,
   onPickLocalVideo,
@@ -59,7 +74,7 @@ export function SettingsModal({
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#090B1A]/75 p-4 backdrop-blur-xl">
-      <div className="w-full max-w-lg rounded-[28px] border border-white/20 bg-[#12162E]/95 p-6 text-white shadow-[0_32px_100px_rgba(0,0,0,0.65)]">
+      <div className="max-h-[90vh] w-full max-w-lg overflow-y-auto rounded-[28px] border border-white/20 bg-[#12162E]/95 p-6 text-white shadow-[0_32px_100px_rgba(0,0,0,0.65)]">
         <div className="mb-5 flex items-center justify-between border-b border-white/10 pb-4">
           <div className="flex items-center gap-2.5">
             <div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-gradient-to-br from-[#00E5FF] to-[#7A2BFF] text-white">
@@ -215,6 +230,104 @@ export function SettingsModal({
                 {showSyncDebug ? "ON" : "OFF"}
               </span>
             </button>
+
+            <button
+              type="button"
+              onClick={() => {
+                soundEngine.playMenuNavigate();
+                onToggleExtraOverlays();
+              }}
+              className={`flex items-center justify-between rounded-2xl border p-3.5 text-left transition sm:col-span-2 ${
+                showExtraOverlays
+                  ? "border-[#FFD426] bg-[#FFD426]/15"
+                  : "border-white/10 bg-white/5 hover:border-white/25"
+              }`}
+            >
+              <div className="flex items-center gap-2.5">
+                <Layers
+                  className={`h-5 w-5 ${
+                    showExtraOverlays ? "text-[#FFD426]" : "text-white/50"
+                  }`}
+                />
+                <div>
+                  <p className="font-display text-xs font-black uppercase">
+                    Pictogramas / Karaokê Extras no Palco
+                  </p>
+                  <p className="text-[11px] text-white/60">
+                    Desligado por padrão em vídeos de gameplay que já exibem a HUD oficial
+                  </p>
+                </div>
+              </div>
+              <span
+                className={`rounded-full px-2 py-0.5 text-[10px] font-black ${
+                  showExtraOverlays
+                    ? "bg-[#FFD426] text-[#090B1A]"
+                    : "bg-white/10 text-white/60"
+                }`}
+              >
+                {showExtraOverlays ? "ON" : "OFF"}
+              </span>
+            </button>
+
+            {/* Slider Ajuste de Sincronia (-400ms a +400ms) */}
+            <div className="space-y-2 rounded-2xl border border-white/10 bg-white/5 p-3.5 sm:col-span-2">
+              <div className="flex items-center justify-between text-xs font-bold">
+                <span className="flex items-center gap-1.5 text-white/90">
+                  <Clock className="h-4 w-4 text-[#00E5FF]" />
+                  Ajuste de Sincronia (ms)
+                </span>
+                <span className="font-mono-num font-black text-[#00E5FF]">
+                  {syncOffsetMs > 0 ? `+${syncOffsetMs}ms` : `${syncOffsetMs}ms`}
+                </span>
+              </div>
+              <input
+                type="range"
+                min={-400}
+                max={400}
+                step={25}
+                value={syncOffsetMs}
+                onChange={(e) => onChangeSyncOffsetMs(Number(e.target.value))}
+                className="h-2 w-full cursor-pointer accent-[#00E5FF]"
+              />
+              <div className="flex items-center justify-between text-[10px] text-white/50">
+                <span>-400ms (mais cedo)</span>
+                <button
+                  type="button"
+                  onClick={() => onChangeSyncOffsetMs(0)}
+                  className="text-white/70 underline hover:text-white"
+                >
+                  Zerar (0ms)
+                </button>
+                <span>+400ms (mais tarde)</span>
+              </div>
+            </div>
+
+            {onOpenReplaceVideo && selectedSongTitle && (
+              <button
+                type="button"
+                onClick={() => {
+                  soundEngine.playMenuNavigate();
+                  onClose();
+                  onOpenReplaceVideo();
+                }}
+                className="flex items-center justify-between rounded-2xl border border-[#FFD426]/40 bg-[#FFD426]/10 p-3.5 text-left transition hover:border-[#FFD426] sm:col-span-2"
+              >
+                <div className="flex items-center gap-2.5">
+                  <Video className="h-5 w-5 text-[#FFD426]" />
+                  <div>
+                    <p className="font-display text-xs font-black uppercase text-[#FFD426]">
+                      Trocar Vídeo (Colar URL do YouTube)
+                    </p>
+                    <p className="text-[11px] text-white/70">
+                      Substituir vídeo de &ldquo;{selectedSongTitle}&rdquo; em 1080p/720p
+                    </p>
+                  </div>
+                </div>
+                <span className="rounded-full bg-[#FFD426] px-2.5 py-0.5 text-[10px] font-black text-[#090B1A]">
+                  ABRIR
+                </span>
+              </button>
+            )}
 
             <div className="rounded-2xl border border-white/10 bg-white/5 p-3 sm:col-span-2">
               <label className="mb-1 flex items-center gap-1.5 text-[11px] font-bold text-white/70">

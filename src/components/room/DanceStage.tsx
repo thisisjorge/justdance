@@ -57,6 +57,7 @@ interface DanceStageProps {
   trackerFps: number;
   trackerEnergy: number;
   showSyncDebug?: boolean;
+  showExtraOverlays?: boolean;
   liveTelemetry?: LiveSyncTelemetry | null;
   livekitToken: string | null;
   livekitUrl: string | null;
@@ -98,6 +99,7 @@ export function DanceStage({
   trackerFps,
   trackerEnergy,
   showSyncDebug,
+  showExtraOverlays = false,
   liveTelemetry,
   livekitToken,
   livekitUrl,
@@ -603,9 +605,9 @@ export function DanceStage({
         )}
       </div>
 
-      {/* Lateral direita flutuante: Webcams LiveKit (6+) + Chat recolhível */}
+      {/* Lateral direita flutuante: Webcams LiveKit (6+) + Chat recolhível — margem inferior livre para pictogramas reais do vídeo */}
       {showSideCameras && (
-        <div className="fixed right-4 top-16 z-20 flex w-64 flex-col gap-2 sm:right-6">
+        <div className="fixed right-4 top-16 z-20 flex max-h-[calc(100vh-11rem)] w-64 flex-col gap-2 overflow-y-auto sm:right-6">
           <WebcamGrid
             players={players}
             localPlayerId={localPlayerId}
@@ -643,16 +645,18 @@ export function DanceStage({
         </div>
       )}
 
-      {/* Canto inferior esquerdo: Karaokê */}
-      {isPlaying && song.lyrics.length > 0 && (
-        <div className="fixed bottom-5 left-4 z-20 sm:left-6">
-          <KaraokeOverlay
-            lyrics={song.lyrics}
-            currentTimeMs={currentTimeMs}
-            accentColor={song.accentColor}
-          />
-        </div>
-      )}
+      {/* Canto inferior esquerdo: Karaokê (somente UbiArt .ktape real ou se usuário ligar nas Configurações) */}
+      {isPlaying &&
+        (song.hasRealUbiArtTape || showExtraOverlays) &&
+        song.lyrics.length > 0 && (
+          <div className="fixed bottom-5 left-4 z-20 sm:left-6">
+            <KaraokeOverlay
+              lyrics={song.lyrics}
+              currentTimeMs={currentTimeMs}
+              accentColor={song.accentColor}
+            />
+          </div>
+        )}
 
       {/* Reações da plateia */}
       <div className="pointer-events-none fixed bottom-36 right-6 z-20 flex flex-col items-end gap-2">
@@ -666,8 +670,8 @@ export function DanceStage({
         ))}
       </div>
 
-      {/* Canto inferior direito: Esteira de Pictogramas */}
-      {isPlaying && (
+      {/* Canto inferior direito: Esteira de Pictogramas (oculta por padrão em vídeos de gameplay que já têm pictogramas reais) */}
+      {isPlaying && (song.hasRealUbiArtTape || showExtraOverlays) && (
         <div className="fixed bottom-4 right-4 z-20 sm:right-6">
           <PictogramRail
             pictograms={song.pictograms}

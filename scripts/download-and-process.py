@@ -226,8 +226,8 @@ def detect_trim_bounds(video_path: Path) -> tuple[float, float, float]:
 
     landmarker = _create_image_landmarker()
     try:
-        # 1. Scan sequencial dos primeiros 42s em passos de 0.5s (sem seeks caros)
-        scan_start_max = min(42.0, duration * 0.35)
+        # 1. Scan sequencial conservador dos primeiros 24s em passos de 0.5s
+        scan_start_max = min(24.0, duration * 0.20)
         start_hits: list[tuple[float, bool]] = []
         next_t = 0.0
         frame_idx = 0
@@ -266,8 +266,8 @@ def detect_trim_bounds(video_path: Path) -> tuple[float, float, float]:
                 trim_start = max(0.0, start_hits[i][0] - 0.4)
                 break
 
-        # 2. Scan sequencial dos últimos 45s (apenas 1 seek inicial + leitura direta)
-        scan_end_min = max(scan_start_max + 20.0, duration - 45.0)
+        # 2. Scan sequencial conservador dos últimos 28s (apenas placar/outro/silêncio final)
+        scan_end_min = max(scan_start_max + 20.0, duration - 28.0)
         cap.set(cv2.CAP_PROP_POS_MSEC, scan_end_min * 1000.0)
         end_hits: list[tuple[float, bool]] = []
         next_t = scan_end_min
@@ -315,8 +315,14 @@ def detect_trim_bounds(video_path: Path) -> tuple[float, float, float]:
 
 def auto_trim_video(video_path: Path) -> dict[str, Any]:
     trim_start, trim_end, orig_duration = detect_trim_bounds(video_path)
+    # Modo conservador: limita cortes a no máximo 22s no início e 28s no fim, sem cortar nada do meio
+    trim_start = min(trim_start, 22.0)
+    trim_end = max(trim_end, orig_duration - 28.0)
     kept = trim_end - trim_start
-    needs_trim = (trim_start >= 1.2 or (orig_duration - trim_end) >= 2.0) and kept >= 85.0
+    needs_trim = (
+        (trim_start >= 2.0 or (orig_duration - trim_end) >= 2.5)
+        and kept >= max(90.0, orig_duration * 0.65)
+    )
 
     if not needs_trim:
         return {
@@ -425,7 +431,7 @@ def download_hd_video(
                 "--merge-output-format",
                 "mp4",
                 "--match-filter",
-                "!is_live & original_url!*=/shorts/ & duration >= 100 & duration <= 360",
+                "!is_live & original_url!*=/shorts/ & duration >= 100 & duration <= 360 & title!*~=cover & title!*~=reaction & title!*~=react & title!*~=split & title!*~=tutorial & title!*~=lyric",
                 "--sponsorblock-remove",
                 "intro,outro,selfpromo,interaction",
                 "--max-downloads",
@@ -468,6 +474,221 @@ def download_hd_video(
             last_err = (proc.stderr or proc.stdout or "Sem correspondência HD").strip()[-350:]
 
     raise RuntimeError(f"Não foi possível baixar vídeo >= 720p (100-360s): {last_err}")
+
+
+def download_exact_url(
+    url: str, target_video: Path, target_cover: Path
+) -> dict[str, Any]:
+    """Baixa exatamente a URL do YouTube informada em 1080p/720p H.264/MP4."""
+    format_spec = (
+        "bestvideo[height<=1080][height>=720][fps>=50][vcodec^=avc1]+bestaudio[ext=m4a]/"
+        "bestvideo[height<=1080][height>=720][vcodec^=avc1]+bestaudio[ext=m4a]/"
+        "best[height<=1080][height>=720][ext=mp4]/"
+        "bestvideo[height<=1080][height>=720]+bestaudio/"
+        "best[ext=mp4]/best"
+    )
+    node_path = shutil.which("node") or r"C:\Program Files\nodejs\node.exe"
+    js_runtime_arg = f"node:{node_path}" if Path(node_path).exists() else "node"
+
+    with tempfile.TemporaryDirectory(prefix="jd_url_") as tmp_dir_str:
+        tmp_dir = Path(tmp_dir_str)
+        out_tpl = str(tmp_dir / "raw.%(ext)s")
+        cmd = [
+            "yt-dlp",
+            url,
+            "--js-runtimes",
+            js_runtime_arg,
+            "--remote-components",
+            "ejs:github",
+            "-f",
+            format_spec,
+            "--merge-output-format",
+            "mp4",
+            "--no-playlist",
+            "--retries",
+            "4",
+            "--write-thumbnail",
+            "--convert-thumbnails",
+            "jpg",
+            "-o",
+            out_tpl,
+        ]
+        proc = subprocess.run(cmd, capture_output=True, text=True, check=False)
+        downloaded_mp4 = tmp_dir / "raw.mp4"
+        if not downloaded_mp4.exists():
+            mp4s = [p for p in tmp_dir.glob("*.mp4") if p.stat().st_size > 200_000]
+            if mp4s:
+                downloaded_mp4 = mp4s[0]
+
+        if not downloaded_mp4.exists() or downloaded_mp4.stat().st_size < 200_000:
+            err = (proc.stderr or proc.stdout or "Falha ao baixar URL").strip()[-350:]
+            raise RuntimeError(f"Erro ao baixar URL do YouTube: {err}")
+
+        info = probe_video(downloaded_mp4)
+        shutil.move(str(downloaded_mp4), str(target_video))
+
+        thumb = tmp_dir / "raw.jpg"
+        if not thumb.exists():
+            jpgs = list(tmp_dir.glob("*.jpg"))
+            if jpgs:
+                thumb = jpgs[0]
+        if thumb.exists():
+            shutil.move(str(thumb), str(target_cover))
+        return info
+
+
+def replace_video_for_song(
+    slug: str, url: str = "", query: str = ""
+) -> dict[str, Any]:
+    """
+    Substitui o vídeo de uma música existente por uma URL exata do YouTube (ou busca HD estrita).
+    Se a música for secreta (`secret: true` com `audio.mp3`), preserva 100% do áudio do SoundCloud
+    sem vazar nada do áudio original do YouTube.
+    """
+    song_dir = (SONGS_ROOT / slug).resolve()
+    if not song_dir.is_dir():
+        raise FileNotFoundError(f"Pasta da música não encontrada: {slug}")
+
+    songdesc_path = song_dir / "songdesc.json"
+    desc: dict[str, Any] = {}
+    if songdesc_path.exists():
+        try:
+            desc = json.loads(songdesc_path.read_text(encoding="utf-8"))
+        except Exception:
+            desc = {}
+
+    is_secret = bool(desc.get("secret") is True)
+    audio_path = song_dir / "audio.mp3"
+    video_path = song_dir / "video.mp4"
+    cover_path = song_dir / "cover.jpg"
+
+    tmp_vid = song_dir / f".replace_{os.getpid()}.mp4"
+    tmp_cov = song_dir / f".replace_{os.getpid()}.jpg"
+
+    try:
+        if url.strip():
+            download_exact_url(url.strip(), tmp_vid, tmp_cov)
+        elif query.strip():
+            download_hd_video([query.strip()], tmp_vid, tmp_cov)
+        else:
+            raise ValueError("Informe --url ou --query para substituir o vídeo.")
+
+        trim_info = auto_trim_video(tmp_vid)
+
+        secret_audio_preserved = False
+        if is_secret and audio_path.exists():
+            # Troca 100% limpa: vídeo novo (-map 0:v:0) + áudio exclusivo do SoundCloud (-map 1:a:0)
+            audio_info = probe_video(audio_path)
+            # ffprobe para áudio puro
+            dur_proc = subprocess.run(
+                [
+                    "ffprobe",
+                    "-v",
+                    "error",
+                    "-show_entries",
+                    "format=duration",
+                    "-of",
+                    "default=noprint_wrappers=1:nokey=1",
+                    str(audio_path),
+                ],
+                capture_output=True,
+                text=True,
+                check=False,
+            )
+            audio_dur = float((dur_proc.stdout or "0").strip() or 0.0)
+            if audio_dur < 10.0:
+                audio_dur = float(probe_video(tmp_vid)["duration"] or 180.0)
+
+            remux_out = song_dir / f".remux_{os.getpid()}.mp4"
+            cmd = [
+                "ffmpeg",
+                "-y",
+                "-v",
+                "error",
+                "-stream_loop",
+                "-1",
+                "-i",
+                str(tmp_vid),
+                "-i",
+                str(audio_path),
+                "-map",
+                "0:v:0",
+                "-map",
+                "1:a:0",
+                "-c:v",
+                "libx264",
+                "-preset",
+                "veryfast",
+                "-crf",
+                "21",
+                "-pix_fmt",
+                "yuv420p",
+                "-c:a",
+                "aac",
+                "-b:a",
+                "192k",
+                "-t",
+                f"{audio_dur:.3f}",
+                "-movflags",
+                "+faststart",
+                str(remux_out),
+            ]
+            proc = subprocess.run(cmd, capture_output=True, text=True, check=False)
+            if proc.returncode != 0 or not remux_out.exists():
+                raise RuntimeError(f"Falha ao aplicar áudio do SoundCloud: {proc.stderr[-300:]}")
+            shutil.move(str(remux_out), str(video_path))
+            secret_audio_preserved = True
+            # Preserva capa original do SoundCloud se existir
+            if not cover_path.exists() and tmp_cov.exists():
+                shutil.move(str(tmp_cov), str(cover_path))
+        else:
+            shutil.move(str(tmp_vid), str(video_path))
+            if tmp_cov.exists():
+                shutil.move(str(tmp_cov), str(cover_path))
+            else:
+                subprocess.run(
+                    [
+                        "ffmpeg",
+                        "-y",
+                        "-v",
+                        "error",
+                        "-ss",
+                        "20",
+                        "-i",
+                        str(video_path),
+                        "-frames:v",
+                        "1",
+                        "-q:v",
+                        "2",
+                        str(cover_path),
+                    ],
+                    check=False,
+                )
+
+        final_info = probe_video(video_path)
+        duration_ms = int(round((final_info["duration"] or 180.0) * 1000.0))
+        desc["DurationMs"] = duration_ms
+        desc["autoTrimmed"] = True
+        songdesc_path.write_text(
+            json.dumps(desc, indent=2, ensure_ascii=False), encoding="utf-8"
+        )
+
+        pose_info = extract_pose_track(song_dir)
+        return {
+            "ok": True,
+            "slug": slug,
+            "width": final_info["width"],
+            "height": final_info["height"],
+            "fps": round(float(final_info["fps"] or 0.0), 1),
+            "durationMs": pose_info["durationMs"],
+            "trimmed": trim_info.get("trimmed", False),
+            "windows": pose_info["windows"],
+            "goldMoves": pose_info["goldMoves"],
+            "secretAudioPreserved": secret_audio_preserved,
+        }
+    finally:
+        tmp_vid.unlink(missing_ok=True)
+        tmp_cov.unlink(missing_ok=True)
 
 
 def ensure_cover_and_tapes(
@@ -753,8 +974,13 @@ def main() -> int:
     parser = argparse.ArgumentParser(
         description="Download HD (1080p60/720p) + Auto-Trim + Extração de pose_track.json"
     )
-    parser.add_argument("--mode", choices=["download", "reprocess-all"], required=True)
+    parser.add_argument(
+        "--mode",
+        choices=["download", "reprocess-all", "replace-video"],
+        required=True,
+    )
     parser.add_argument("--query", default="")
+    parser.add_argument("--url", default="")
     parser.add_argument("--slug", default="")
     parser.add_argument("--title", default="")
     parser.add_argument("--artist", default="Just Dance+")
@@ -769,6 +995,12 @@ def main() -> int:
             if not args.slug or not args.query:
                 raise ValueError("--slug e --query são obrigatórios em --mode download")
             res = process_single_download(args)
+            print(json.dumps(res, ensure_ascii=False))
+            return 0
+        elif args.mode == "replace-video":
+            if not args.slug or (not args.url and not args.query):
+                raise ValueError("--slug e (--url ou --query) são obrigatórios em --mode replace-video")
+            res = replace_video_for_song(args.slug, url=args.url, query=args.query)
             print(json.dumps(res, ensure_ascii=False))
             return 0
         else:

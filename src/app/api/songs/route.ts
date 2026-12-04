@@ -187,6 +187,12 @@ async function parseSongFolder(
   const poseTrackFile =
     files.find((f) => f.lower === "pose_track.json") ?? null;
 
+  const hasRealUbiArtTape = Boolean(
+    (dtapeFile && dtapeFile.lower.endsWith(".ckd")) ||
+      (ktapeFile && ktapeFile.lower.endsWith(".ckd")) ||
+      msmFiles.length > 0
+  );
+
   const isUbiArtMode = Boolean(
     dtapeFile || msmFiles.length > 0 || pictoFiles.length > 0
   );
@@ -322,10 +328,19 @@ async function parseSongFolder(
 
   const songId = folderName.toLowerCase().replace(/[^a-z0-9-_]+/g, "-");
 
+  // Cache-bust baseado no mtime do vídeo para refletir imediatamente após "Trocar Vídeo"
+  let videoVer = "";
+  try {
+    const stat = await fs.stat(mainVideo.absPath);
+    videoVer = `?v=${Math.floor(stat.mtimeMs)}`;
+  } catch {
+    videoVer = "";
+  }
+
   return {
     id: songId,
     folderName,
-    sourceMode: isUbiArtMode ? "ubiart" : "video-direct",
+    sourceMode: hasRealUbiArtTape ? "ubiart" : "video-direct",
     title: descMeta.title || folderName.replace(/[_-]+/g, " "),
     artist:
       descMeta.artist ||
@@ -341,8 +356,10 @@ async function parseSongFolder(
     edition: descMeta.edition,
     accentColor: descMeta.accentColor ?? (isUbiArtMode ? "#FF1E8A" : "#00C2FF"),
     secondaryColor: descMeta.secondaryColor ?? "#FFD000",
-    coverUrl: coverFile ? toPublicSongUrl(folderName, coverFile.relPath) : null,
-    videoUrl: toPublicSongUrl(folderName, mainVideo.relPath),
+    coverUrl: coverFile
+      ? `${toPublicSongUrl(folderName, coverFile.relPath)}${videoVer}`
+      : null,
+    videoUrl: `${toPublicSongUrl(folderName, mainVideo.relPath)}${videoVer}`,
     audioUrl: mainAudio ? toPublicSongUrl(folderName, mainAudio.relPath) : null,
     previewAudioUrl: previewAudio
       ? toPublicSongUrl(folderName, previewAudio.relPath)
@@ -350,9 +367,10 @@ async function parseSongFolder(
         ? toPublicSongUrl(folderName, mainAudio.relPath)
         : null,
     poseTrackUrl: poseTrackFile
-      ? toPublicSongUrl(folderName, poseTrackFile.relPath)
+      ? `${toPublicSongUrl(folderName, poseTrackFile.relPath)}${videoVer}`
       : null,
     hasPoseTrack: Boolean(poseTrackFile),
+    hasRealUbiArtTape,
     hasMsmData: msmFiles.length > 0,
     pictograms,
     goldMoves,

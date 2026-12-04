@@ -36,9 +36,46 @@ function clamp01(v: number): number {
   return Math.max(0, Math.min(1, v));
 }
 
-const HUMAN_OFFSETS_MS = [-180, -90, 0, 90, 180] as const;
-const MIN_PLAYER_SPEED_GATE = 0.22;
+/**
+ * Compensação de reação humana (Best-of-Window):
+ * O jogador vê o coach em `t` e reage ~250ms depois, então testamos encaixe em [t - 450ms, t + 120ms].
+ */
+const REACTION_OFFSETS_MS = [-120, -40, 40, 120, 200, 280, 360, 450] as const;
+const MIN_PLAYER_SPEED_GATE = 0.20;
 const MIN_COACH_ACTIVE_ENERGY = 0.42;
+const TARGET_SUBWINDOW_MS = 750;
+
+/** Subdivide janelas longas do pose_track em sub-janelas contínuas de ~750ms estilo Kinect/Just Dance */
+export function buildContinuousPoseWindows(
+  windows: PoseTrackWindow[]
+): PoseTrackWindow[] {
+  const out: PoseTrackWindow[] = [];
+  for (const w of windows) {
+    const dur = w.endMs - w.startMs;
+    if (dur < 1200) {
+      out.push(w);
+      continue;
+    }
+    const parts = Math.max(2, Math.round(dur / TARGET_SUBWINDOW_MS));
+    const partDur = dur / parts;
+    for (let i = 0; i < parts; i++) {
+      const startMs = Math.round(w.startMs + i * partDur);
+      const endMs =
+        i === parts - 1 ? w.endMs : Math.round(w.startMs + (i + 1) * partDur);
+      // Mantém Gold Move apenas na sub-janela de pico (última metade) para não duplicar bônus
+      const isGoldPart = w.isGold && i === parts - 1;
+      out.push({
+        ...w,
+        id: `${w.id}-s${i}`,
+        startMs,
+        endMs,
+        isGold: isGoldPart,
+        name: isGoldPart ? w.name : `${w.name}`,
+      });
+    }
+  }
+  return out;
+}
 
 export interface StarProgress {
   stars: number; // 0..5
@@ -77,8 +114,9 @@ export function getSongMaxScore(
   poseTrack?: PoseTrackData | null
 ): number {
   if (poseTrack && poseTrack.windows.length > 0) {
+    const expanded = buildContinuousPoseWindows(poseTrack.windows);
     let total = 0;
-    for (const w of poseTrack.windows) {
+    for (const w of expanded) {
       total += RATING_POINTS.PERFECT + (w.isGold ? GOLD_MOVE_BONUS : 0);
     }
     return Math.max(total, 2000);
@@ -197,7 +235,10 @@ function comparePosePair(
     const cn = norm2(cVec);
     if (pn > 0.2 && cn > 0.2) {
       const cosA = dot2(pVec, cVec) / (pn * cn);
-      poseWeighted += Math.max(0, cosA) * weight;
+      // Curva suave: tolera micro-desvios angulares (~15-20°) naturais da webcam sem aliviar braço errado
+      const smoothPose =
+        cosA >= 0.94 ? 1.0 : cosA > 0 ? Math.pow(cosA, 0.78) : 0;
+      poseWeighted += smoothPose * weight;
     }
   }
 
@@ -234,29 +275,42 @@ function comparePosePair(
 }
 
 function ratingFromConfidence(confidence: number): MoveRating {
-  if (confidence >= 0.82) return "PERFECT";
-  if (confidence >= 0.68) return "SUPER";
-  if (confidence >= 0.54) return "GOOD";
-  if (confidence >= 0.40) return "OK";
+  if (confidence >= 0.80) return "PERFECT";
+  if (confidence >= 0.66) return "SUPER";
+  if (confidence >= 0.52) return "GOOD";
+  if (confidence >= 0.38) return "OK";
   return "X";
 }
 
 /**
- * Avaliador Híbrido Real:
- * - Webcam (`PoseTrackData` ativo): compara vetores de braços/tronco (60%), direção 2D
- *   dos punhos (25%) e energia com gate anti-parado rigoroso (15%) contra o dançarino real.
+ * Avaliador Híbrido Real (Sensação Just Dance / Kinect):
+ * - Webcam (`PoseTrackData` ativo): sub-janelas contínuas de ~750ms com compensação de
+ *   reação humana [t - 450ms, t + 120ms] + `syncOffsetMs` configurável:
+ *   55% pose dos braços + 30% ritmo/energia de movimento + 15% direção geral,
+ *   mantendo bloqueio rígido para jogador parado (X / 0 pts).
  * - Celular (`DeviceMotionEvent` 30Hz): avalia contra as janelas reais derivadas de `pose_track.json`.
  */
 export class HybridMoveEvaluator {
   private buffer: MotionSample[] = [];
   private poseBuffer: PlayerPoseFrame[] = [];
   private poseTrack: PoseTrackData | null = null;
+  private evalWindows: PoseTrackWindow[] = [];
+  private syncOffsetMs = 0;
   private evaluatedMoveIds = new Set<string>();
   private readonly maxBufferMs = 5000;
-  private readonly latencyPaddingMs = 200;
+  private readonly latencyPaddingMs = 480;
+
+  public setSyncOffsetMs(offsetMs: number): void {
+    this.syncOffsetMs = Math.max(-400, Math.min(400, Math.round(offsetMs)));
+  }
+
+  public getSyncOffsetMs(): number {
+    return this.syncOffsetMs;
+  }
 
   public setPoseTrack(track: PoseTrackData | null): void {
     this.poseTrack = track;
+    this.evalWindows = track ? buildContinuousPoseWindows(track.windows) : [];
     this.evaluatedMoveIds.clear();
   }
 
@@ -301,10 +355,11 @@ export class HybridMoveEvaluator {
   ): EvaluationResult[] {
     const results: EvaluationResult[] = [];
 
-    if (this.poseTrack && this.poseTrack.windows.length > 0) {
-      for (const win of this.poseTrack.windows) {
+    if (this.poseTrack && this.evalWindows.length > 0) {
+      const waitMs = Math.max(260, 460 + Math.max(0, this.syncOffsetMs));
+      for (const win of this.evalWindows) {
         if (this.evaluatedMoveIds.has(win.id)) continue;
-        if (songTimeMs >= win.endMs + this.latencyPaddingMs) {
+        if (songTimeMs >= win.endMs + waitMs) {
           this.evaluatedMoveIds.add(win.id);
           results.push(
             playerRole === "mobile"
@@ -342,7 +397,10 @@ export class HybridMoveEvaluator {
     }
 
     const coachWindow = this.poseTrack.frames.filter(
-      (f) => f.ok === 1 && Math.abs(f.t - songTimeMs) <= 250
+      (f) =>
+        f.ok === 1 &&
+        f.t >= songTimeMs - 500 - this.syncOffsetMs &&
+        f.t <= songTimeMs + 180 - this.syncOffsetMs
     );
     if (coachWindow.length === 0) {
       return {
@@ -387,10 +445,10 @@ export class HybridMoveEvaluator {
     let bestPose = 0;
     let bestDir = 0;
 
-    for (const offset of HUMAN_OFFSETS_MS) {
-      const targetT = songTimeMs - offset;
+    for (const offset of REACTION_OFFSETS_MS) {
+      const targetT = songTimeMs - offset - this.syncOffsetMs;
       let nearestCoach: PoseTrackFrame | null = null;
-      let bestDt = 180;
+      let bestDt = 150;
       for (const cf of coachWindow) {
         const dt = Math.abs(cf.t - targetT);
         if (dt < bestDt) {
@@ -402,9 +460,9 @@ export class HybridMoveEvaluator {
       const { poseSim, dirSim } = comparePosePair(latestPlayer, nearestCoach);
       const ratio = avgSpeed / Math.max(coachMeanE, 0.45);
       const energyScore =
-        ratio > 3.5 ? Math.max(0.25, 1 - (ratio - 3.5) * 0.25) : Math.min(1, ratio);
-      const raw = poseSim * 0.6 + dirSim * 0.25 + energyScore * 0.15;
-      const guarded = poseSim < 0.35 ? Math.min(raw, 0.38) : raw;
+        ratio > 3.5 ? Math.max(0.3, 1 - (ratio - 3.5) * 0.22) : Math.min(1, ratio);
+      const raw = poseSim * 0.55 + energyScore * 0.3 + dirSim * 0.15;
+      const guarded = poseSim < 0.32 ? Math.min(raw, 0.36) : raw;
       const combined = clamp01(guarded);
       if (combined > bestCombined) {
         bestCombined = combined;
@@ -434,14 +492,14 @@ export class HybridMoveEvaluator {
 
     const playerFrames = this.poseBuffer.filter(
       (f) =>
-        f.ts >= win.startMs - this.latencyPaddingMs &&
-        f.ts <= win.endMs + this.latencyPaddingMs
+        f.ts >= win.startMs - 180 + this.syncOffsetMs &&
+        f.ts <= win.endMs + 480 + this.syncOffsetMs
     );
     const validPlayer = playerFrames.filter((f) => f.valid);
     const validRatio =
       playerFrames.length > 0 ? validPlayer.length / playerFrames.length : 0;
 
-    if (validPlayer.length < 2 || validRatio < 0.35 || coachFrames.length === 0) {
+    if (validPlayer.length < 2 || validRatio < 0.30 || coachFrames.length === 0) {
       return {
         moveId: win.id,
         moveName: win.name,
@@ -482,15 +540,16 @@ export class HybridMoveEvaluator {
     let bestDirSim = 0;
     let bestWeightedSum = -1e9;
 
-    for (const offsetMs of HUMAN_OFFSETS_MS) {
+    // Best-of-Window na reação humana [t - 450ms, t + 120ms] + syncOffsetMs
+    for (const offsetMs of REACTION_OFFSETS_MS) {
       let poseSum = 0;
       let dirSum = 0;
       let matched = 0;
 
       for (const cf of coachFrames) {
-        const targetPlayerTs = cf.t + offsetMs;
+        const targetPlayerTs = cf.t + offsetMs + this.syncOffsetMs;
         let nearest: PlayerPoseFrame | null = null;
-        let bestDt = 140;
+        let bestDt = 150;
         for (const pf of validPlayer) {
           const dt = Math.abs(pf.ts - targetPlayerTs);
           if (dt < bestDt) {
@@ -508,7 +567,7 @@ export class HybridMoveEvaluator {
       if (matched === 0) continue;
       const meanPose = poseSum / matched;
       const meanDir = dirSum / matched;
-      const wSum = meanPose * 0.6 + meanDir * 0.25;
+      const wSum = meanPose * 0.55 + meanDir * 0.15;
       if (wSum > bestWeightedSum) {
         bestWeightedSum = wSum;
         bestPoseSim = meanPose;
@@ -534,13 +593,14 @@ export class HybridMoveEvaluator {
     const energyRatio = avgPlayerSpeed / Math.max(win.coachEnergy, 0.45);
     const energyScore =
       energyRatio > 3.5
-        ? Math.max(0.25, 1 - (energyRatio - 3.5) * 0.25)
+        ? Math.max(0.3, 1 - (energyRatio - 3.5) * 0.22)
         : Math.min(1, energyRatio);
 
-    let combined = bestPoseSim * 0.6 + bestDirSim * 0.25 + energyScore * 0.15;
+    // Pesos: 55% pose dos braços + 30% ritmo/energia + 15% direção geral
+    let combined = bestPoseSim * 0.55 + energyScore * 0.30 + bestDirSim * 0.15;
     // Bloqueia chacoalhar aleatório sem postura mínima compatível
-    if (bestPoseSim < 0.35) {
-      combined = Math.min(combined, 0.38);
+    if (bestPoseSim < 0.32) {
+      combined = Math.min(combined, 0.36);
     }
 
     const confidence = clamp01(combined);

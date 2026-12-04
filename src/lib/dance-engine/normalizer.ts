@@ -172,10 +172,11 @@ export class WebcamAccelerationNormalizer {
     }
 
     const vis = (lm: PoseLandmarkLike) => lm.visibility ?? 1;
-    const torsoOk =
-      vis(ls) >= MIN_VIS_TORSO &&
-      vis(rs) >= MIN_VIS_TORSO &&
-      (vis(lh) >= 0.2 || vis(rh) >= 0.2);
+    // Fallback para Webcam de Mesa (Meio Corpo): exige apenas os ombros (11 e 12).
+    // Se os quadris (23/24) não estiverem visíveis, normaliza pela largura dos ombros!
+    const shouldersOk =
+      vis(ls) >= MIN_VIS_TORSO && vis(rs) >= MIN_VIS_TORSO;
+    const hipsVisible = vis(lh) >= 0.25 && vis(rh) >= 0.25;
 
     // No preview espelhado (-scale-x-100):
     // Lado esquerdo da tela = braço anatômico ESQUERDO do jogador (11->13->15)
@@ -193,7 +194,7 @@ export class WebcamAccelerationNormalizer {
         ? 1
         : 0;
 
-    if (!torsoOk || (visL === 0 && visR === 0)) {
+    if (!shouldersOk || (visL === 0 && visR === 0)) {
       this.prevScreenLPos = null;
       this.prevScreenRPos = null;
       this.prevPoseVecs = null;
@@ -219,15 +220,28 @@ export class WebcamAccelerationNormalizer {
 
     const scX = (lsX + rsX) * 0.5;
     const scY = (lsY + rsY) * 0.5;
-    const hcX = (mx(lh) + mx(rh)) * 0.5;
-    const hcY = (my(lh) + my(rh)) * 0.5;
-    const torsoLen = Math.max(Math.hypot(scX - hcX, scY - hcY), 0.08);
+    const shoulderWidth = Math.max(Math.hypot(lsX - rsX, lsY - rsY), 0.06);
+
+    let torsoLen: number;
+    let tt: Vec2;
+    if (hipsVisible) {
+      const hcX = (mx(lh) + mx(rh)) * 0.5;
+      const hcY = (my(lh) + my(rh)) * 0.5;
+      torsoLen = Math.max(Math.hypot(scX - hcX, scY - hcY), shoulderWidth * 1.15, 0.08);
+      tt = unit2D(hcX, hcY, scX, scY);
+    } else {
+      // Modo Meio Corpo (Webcam de mesa): estima tronco a partir da largura dos ombros
+      torsoLen = Math.max(shoulderWidth * 1.45, 0.08);
+      // Inclinação perpendicular à linha dos ombros apontando para cima
+      const sDx = rsX - lsX;
+      const sDy = rsY - lsY;
+      tt = unit2D(0, 0, sDy, -Math.abs(sDx) - 0.01);
+    }
 
     const lu = unit2D(lsX, lsY, leX, leY);
     const lf = unit2D(leX, leY, lwX, lwY);
     const ru = unit2D(rsX, rsY, reX, reY);
     const rf = unit2D(reX, reY, rwX, rwY);
-    const tt = unit2D(hcX, hcY, scX, scY);
 
     const rawLPos: Vec2 = [(lwX - scX) / torsoLen, (lwY - scY) / torsoLen];
     const rawRPos: Vec2 = [(rwX - scX) / torsoLen, (rwY - scY) / torsoLen];
@@ -332,13 +346,7 @@ export class WebcamAccelerationNormalizer {
       rh: rightHip,
     } = pts;
 
-    if (
-      !leftShoulder ||
-      !rightShoulder ||
-      !rightWrist ||
-      !leftHip ||
-      !rightHip
-    ) {
+    if (!leftShoulder || !rightShoulder || !rightWrist) {
       return null;
     }
 
@@ -352,13 +360,22 @@ export class WebcamAccelerationNormalizer {
       z: (leftShoulder.z + rightShoulder.z) * 0.5,
     };
 
-    const hipCenter: Vec3 = {
-      x: (leftHip.x + rightHip.x) * 0.5,
-      y: (leftHip.y + rightHip.y) * 0.5,
-      z: (leftHip.z + rightHip.z) * 0.5,
-    };
+    const hipsOk =
+      Boolean(leftHip && rightHip) &&
+      (leftHip?.visibility ?? 0) >= 0.25 &&
+      (rightHip?.visibility ?? 0) >= 0.25;
 
-    const torsoLength = Math.max(distance3D(shoulderCenter, hipCenter), 0.05);
+    let torsoLength: number;
+    if (hipsOk && leftHip && rightHip) {
+      const hipCenter: Vec3 = {
+        x: (leftHip.x + rightHip.x) * 0.5,
+        y: (leftHip.y + rightHip.y) * 0.5,
+        z: (leftHip.z + rightHip.z) * 0.5,
+      };
+      torsoLength = Math.max(distance3D(shoulderCenter, hipCenter), 0.05);
+    } else {
+      torsoLength = Math.max(distance3D(leftShoulder, rightShoulder) * 1.45, 0.05);
+    }
 
     const rawNormalizedPos: Vec3 = {
       x: -(rightWrist.x - shoulderCenter.x) / torsoLength,

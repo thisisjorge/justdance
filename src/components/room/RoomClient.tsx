@@ -53,6 +53,7 @@ import { PartyChat } from "./PartyChat";
 import { PodiumModal } from "./PodiumModal";
 import { SettingsModal } from "./SettingsModal";
 import { SongDownloaderModal } from "./SongDownloaderModal";
+import { ReplaceVideoModal } from "./ReplaceVideoModal";
 
 interface RoomClientProps {
   roomCode: string;
@@ -83,6 +84,10 @@ export function RoomClient({ roomCode }: RoomClientProps) {
   const [phase, setPhase] = useState<RoomPhase>("carousel");
   const [sweatMode, setSweatMode] = useState(false);
   const [showSyncDebug, setShowSyncDebug] = useState(false);
+  const [showExtraOverlays, setShowExtraOverlays] = useState(false);
+  const [syncOffsetMs, setSyncOffsetMs] = useState(0);
+  const [replaceVideoTarget, setReplaceVideoTarget] =
+    useState<UbiArtSong | null>(null);
   const [selectedPoseTrack, setSelectedPoseTrack] =
     useState<PoseTrackData | null>(null);
   const [liveTelemetry, setLiveTelemetry] =
@@ -188,6 +193,17 @@ export function RoomClient({ roomCode }: RoomClientProps) {
     if (saved) setInitialNick(saved);
     const savedDebug = window.localStorage.getItem("justparty_sync_debug");
     if (savedDebug === "1") setShowSyncDebug(true);
+    const savedExtra = window.localStorage.getItem("justparty_extra_overlays");
+    if (savedExtra === "1") setShowExtraOverlays(true);
+    const savedOffset = window.localStorage.getItem("justparty_sync_offset_ms");
+    if (savedOffset !== null) {
+      const parsed = Number(savedOffset);
+      if (Number.isFinite(parsed)) {
+        const clamped = Math.max(-400, Math.min(400, Math.round(parsed)));
+        setSyncOffsetMs(clamped);
+        evaluatorRef.current.setSyncOffsetMs(clamped);
+      }
+    }
   }, []);
 
   // Gera QR Code do celular
@@ -886,6 +902,7 @@ export function RoomClient({ roomCode }: RoomClientProps) {
                 setPhase("coach-select");
               }}
               onOpenDownloader={() => setShowDownloader(true)}
+              onOpenReplaceVideo={(song) => setReplaceVideoTarget(song)}
               fetchLeaderboard={realtime.fetchSongLeaderboard}
             />
           )}
@@ -930,6 +947,7 @@ export function RoomClient({ roomCode }: RoomClientProps) {
           trackerFps={webcamTracker.fps}
           trackerEnergy={webcamTracker.energy}
           showSyncDebug={showSyncDebug}
+          showExtraOverlays={showExtraOverlays}
           liveTelemetry={liveTelemetry}
           livekitToken={livekitCreds.token}
           livekitUrl={livekitCreds.url}
@@ -980,6 +998,9 @@ export function RoomClient({ roomCode }: RoomClientProps) {
           volumes={volumes}
           sweatMode={sweatMode}
           showSyncDebug={showSyncDebug}
+          showExtraOverlays={showExtraOverlays}
+          syncOffsetMs={syncOffsetMs}
+          selectedSongTitle={selectedSong?.title ?? null}
           nickname={localPlayer.nickname}
           onUpdateVolumes={(patch) => soundEngine.setVolumes(patch)}
           onToggleSweatMode={() => setSweatMode((v) => !v)}
@@ -995,6 +1016,34 @@ export function RoomClient({ roomCode }: RoomClientProps) {
               if (!next) setLiveTelemetry(null);
               return next;
             })
+          }
+          onToggleExtraOverlays={() =>
+            setShowExtraOverlays((v) => {
+              const next = !v;
+              if (typeof window !== "undefined") {
+                window.localStorage.setItem(
+                  "justparty_extra_overlays",
+                  next ? "1" : "0"
+                );
+              }
+              return next;
+            })
+          }
+          onChangeSyncOffsetMs={(ms) => {
+            const clamped = Math.max(-400, Math.min(400, Math.round(ms)));
+            setSyncOffsetMs(clamped);
+            evaluatorRef.current.setSyncOffsetMs(clamped);
+            if (typeof window !== "undefined") {
+              window.localStorage.setItem(
+                "justparty_sync_offset_ms",
+                String(clamped)
+              );
+            }
+          }}
+          onOpenReplaceVideo={
+            selectedSong && !selectedSong.videoUrl.startsWith("blob:")
+              ? () => setReplaceVideoTarget(selectedSong)
+              : undefined
           }
           onUpdateNickname={(name) => {
             window.sessionStorage.setItem("justparty_nickname", name);
@@ -1015,6 +1064,19 @@ export function RoomClient({ roomCode }: RoomClientProps) {
             void loadSongs(slug);
           }}
           onClose={() => setShowDownloader(false)}
+        />
+      )}
+
+      {/* Modal Trocar Vídeo por Link do YouTube */}
+      {replaceVideoTarget && (
+        <ReplaceVideoModal
+          song={replaceVideoTarget}
+          onSuccess={(slug) => {
+            poseTrackCacheRef.current.clear();
+            setReplaceVideoTarget(null);
+            void loadSongs(slug);
+          }}
+          onClose={() => setReplaceVideoTarget(null)}
         />
       )}
 

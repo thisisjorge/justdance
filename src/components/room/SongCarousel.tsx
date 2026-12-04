@@ -7,8 +7,10 @@ import {
   Flame,
   Plus,
   Search,
+  Sparkles,
   Trophy,
   Users,
+  Video,
   Volume2,
   VolumeX,
 } from "lucide-react";
@@ -20,7 +22,8 @@ export type PlaylistFilter =
   | "classics"
   | "party"
   | "sweat"
-  | "groups";
+  | "groups"
+  | "secret-bostologia";
 
 interface SongCarouselProps {
   songs: UbiArtSong[];
@@ -35,6 +38,7 @@ interface SongCarouselProps {
   onSelectSong: (song: UbiArtSong) => void;
   onDanceNow: (song: UbiArtSong) => void;
   onOpenDownloader: () => void;
+  onOpenReplaceVideo?: (song: UbiArtSong) => void;
   fetchLeaderboard: (songId: string) => Promise<LeaderboardEntry[]>;
 }
 
@@ -74,6 +78,7 @@ export function SongCarousel({
   onSelectSong,
   onDanceNow,
   onOpenDownloader,
+  onOpenReplaceVideo,
   fetchLeaderboard,
 }: SongCarouselProps) {
   const bgVideoRef = useRef<HTMLVideoElement | null>(null);
@@ -97,13 +102,17 @@ export function SongCarousel({
     [songs, unlockedSecrets]
   );
 
-  // Gatilho do Easter Egg: digitar "bostologia" (case-insensitive, trim) na busca
+  const hasBostologiaUnlocked = unlockedSecrets.includes("bostologia");
+
+  // Gatilho do Easter Egg: digitar "bostologia" desbloqueia o pack, limpa a busca e abre a aba PACK BOSTOLOGIA
   useEffect(() => {
     const clean = searchQuery.trim().toLowerCase();
     if (clean === "bostologia") {
-      if (!unlockedSecrets.includes("bostologia")) {
+      if (!hasBostologiaUnlocked) {
         onUnlockSecret("bostologia");
       }
+      onChangePlaylistFilter("secret-bostologia");
+      setSearchQuery("");
       const firstSecret = songs.find(
         (s) => s.secret && (s.secretCode ?? "").toLowerCase() === "bostologia"
       );
@@ -111,11 +120,32 @@ export function SongCarousel({
         onSelectSong(firstSecret);
       }
     }
-  }, [searchQuery, unlockedSecrets, onUnlockSecret, songs, selectedSongId, onSelectSong]);
+  }, [
+    searchQuery,
+    hasBostologiaUnlocked,
+    onUnlockSecret,
+    onChangePlaylistFilter,
+    songs,
+    selectedSongId,
+    onSelectSong,
+  ]);
 
   const filteredSongs = useMemo(() => {
+    const q = searchQuery.trim().toLowerCase();
+
+    // Se o usuário digitar "bostologia" na busca, mostra imediatamente todas as faixas do pack secreto
+    if (q === "bostologia") {
+      return songs.filter(
+        (s) => (s.secretCode ?? "").toLowerCase() === "bostologia"
+      );
+    }
+
     let list = visiblePool;
-    if (playlistFilter === "classics") {
+    if (playlistFilter === "secret-bostologia") {
+      list = visiblePool.filter(
+        (s) => (s.secretCode ?? "").toLowerCase() === "bostologia"
+      );
+    } else if (playlistFilter === "classics") {
       list = list.filter((s) => (s.year ?? 2018) <= 2014);
     } else if (playlistFilter === "party") {
       list = list.filter((s) => s.bpm >= 122);
@@ -125,7 +155,6 @@ export function SongCarousel({
       list = list.filter((s) => s.coachCount >= 2);
     }
 
-    const q = searchQuery.trim().toLowerCase();
     if (q) {
       list = list.filter(
         (s) =>
@@ -135,7 +164,7 @@ export function SongCarousel({
       );
     }
     return list;
-  }, [visiblePool, playlistFilter, searchQuery]);
+  }, [songs, visiblePool, playlistFilter, searchQuery]);
 
   const activeList = filteredSongs.length > 0 ? filteredSongs : visiblePool;
   const selectedIndex = Math.max(
@@ -397,6 +426,22 @@ export function SongCarousel({
                   </>
                 )}
               </button>
+
+              {onOpenReplaceVideo && !selectedSong.videoUrl.startsWith("blob:") && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    soundEngine.unlock();
+                    soundEngine.playMenuNavigate();
+                    onOpenReplaceVideo(selectedSong);
+                  }}
+                  className="flex items-center gap-1.5 rounded-full border border-white/20 bg-black/40 px-3 py-1.5 text-xs font-bold text-white/85 backdrop-blur hover:border-[#FFD426] hover:text-[#FFD426]"
+                  title="Substituir o vídeo desta música colando um link do YouTube"
+                >
+                  <Video className="h-3.5 w-3.5 text-[#FFD426]" />
+                  Trocar Vídeo
+                </button>
+              )}
             </div>
           </div>
 
@@ -426,6 +471,30 @@ export function SongCarousel({
           <div className="flex flex-wrap items-center justify-between gap-2.5">
             {/* Chips de Playlist */}
             <div className="flex flex-wrap items-center gap-1.5">
+              {hasBostologiaUnlocked && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    soundEngine.unlock();
+                    soundEngine.playMenuNavigate();
+                    onChangePlaylistFilter("secret-bostologia");
+                  }}
+                  className={`flex items-center gap-1 rounded-full px-3.5 py-1 text-xs font-black uppercase tracking-wide transition ${
+                    playlistFilter === "secret-bostologia"
+                      ? "border border-white bg-gradient-to-r from-[#FFD426] via-[#FF2E88] to-[#A855F7] text-white shadow-[0_0_24px_rgba(255,212,38,0.75)]"
+                      : "border border-[#FFD426]/60 bg-[#FFD426]/20 text-[#FFD426] backdrop-blur hover:bg-[#FFD426]/30"
+                  }`}
+                >
+                  <Sparkles className="h-3 w-3" />
+                  PACK BOSTOLOGIA (
+                  {
+                    visiblePool.filter(
+                      (s) => (s.secretCode ?? "").toLowerCase() === "bostologia"
+                    ).length
+                  }
+                  )
+                </button>
+              )}
               {(
                 [
                   { id: "all", label: `Todas (${visiblePool.length})` },

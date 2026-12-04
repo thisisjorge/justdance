@@ -92,12 +92,21 @@ function PlayerCard({
     player.latestRatingAt &&
     Date.now() - player.latestRatingAt < 1200;
 
+  const activeRatingColor =
+    isRecentRating && player.latestRating
+      ? OFFICIAL_RATING_STYLE[player.latestRating].color
+      : null;
+
+  const auraColor = activeRatingColor ?? player.color;
+
   return (
     <div
-      className="relative flex flex-col overflow-hidden rounded-2xl border-2 bg-black/75 backdrop-blur-md"
+      className="relative flex flex-col overflow-hidden rounded-2xl border-2 bg-black/75 backdrop-blur-md transition-all duration-200"
       style={{
-        borderColor: player.color,
-        boxShadow: `0 0 18px ${player.color}44`,
+        borderColor: auraColor,
+        boxShadow: activeRatingColor
+          ? `0 0 28px ${activeRatingColor}AA, inset 0 0 22px ${activeRatingColor}55`
+          : `0 0 18px ${player.color}44`,
       }}
     >
       <div className="relative aspect-video w-full overflow-hidden bg-[#0B0E20]">
@@ -115,6 +124,17 @@ function PlayerCard({
                 width={320}
                 height={180}
                 className="pointer-events-none absolute inset-0 h-full w-full"
+              />
+            )}
+            {/* Aura neon reativa estilo Kinect pulsando na cor da nota */}
+            {activeRatingColor && (
+              <div
+                key={`aura-${player.latestRatingAt}`}
+                className="pointer-events-none absolute inset-0 animate-pulse rounded-xl"
+                style={{
+                  boxShadow: `inset 0 0 36px ${activeRatingColor}88`,
+                  background: `radial-gradient(circle at center, transparent 52%, ${activeRatingColor}33 100%)`,
+                }}
               />
             )}
           </>
