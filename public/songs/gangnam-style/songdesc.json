@@ -1,0 +1,12 @@
+{
+  "Title": "Gangnam Style",
+  "Artist": "PSY",
+  "BPM": 132,
+  "Difficulty": 3,
+  "NumCoach": 2,
+  "DurationMs": 226226,
+  "AccentColor": "#00B8FF",
+  "SecondaryColor": "#FFD426",
+  "Year": 2013,
+  "autoTrimmed": true
+}

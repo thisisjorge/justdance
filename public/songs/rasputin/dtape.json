@@ -1,0 +1,6168 @@
+{
+  "Clips": [
+    {
+      "__class": "MotionClip",
+      "StartTime": 173,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 179,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 221,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 227,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 269,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 275,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 317,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 323,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 365,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 371,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 413,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 419,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 461,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 467,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 509,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 515,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 557,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 563,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 605,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 611,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 653,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 659,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 701,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 707,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 749,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 755,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 797,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 803,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 845,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 851,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 893,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 899,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 941,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 947,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 989,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 995,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 1037,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 1043,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 1085,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 1091,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 1133,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 1139,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 1181,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 1187,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 1229,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 1235,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 1277,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 1283,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 1325,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 1331,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 1373,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 1379,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 1421,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 1427,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 1469,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 1475,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 1517,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 1523,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 1565,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 1571,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 1613,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 1619,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 1661,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 1667,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 1709,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 1715,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 1757,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 1763,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 1805,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 1811,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 1853,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 1859,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 1901,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 1907,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 1949,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 1955,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 1997,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 2003,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 2045,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 2051,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 2093,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 2099,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 2141,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 2147,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 2189,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 2195,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 2237,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 2243,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 2285,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 2291,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 2333,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 2339,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 2381,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 2387,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 2429,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 2435,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 2477,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 2483,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 2525,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 2531,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 2573,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 2579,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 2621,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 2627,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 2669,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 2675,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 2717,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 2723,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 2765,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 2771,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 2813,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 2819,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 2861,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 2867,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 2909,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 2915,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 2957,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 2963,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 3005,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 3011,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 3053,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 3059,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 3101,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 3107,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 3149,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 3155,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 3197,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 3203,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 3245,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 3251,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 3293,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 3299,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 3341,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 3347,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 3389,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 3395,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 3437,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 3443,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 3485,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 3491,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 3533,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 3539,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 3581,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 3587,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 3629,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 3635,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 3677,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 3683,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 3725,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 3731,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 3773,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 3779,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 3821,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 3827,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 3869,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 3875,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 3917,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 3923,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 3965,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 3971,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 4013,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 4019,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 4061,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 4067,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 4109,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 4115,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 4157,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 4163,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 4205,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 4211,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 4253,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 4259,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 4301,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 4307,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 4349,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 4355,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 4397,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 4403,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 4445,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 4451,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 4493,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 4499,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 4541,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 4547,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 4589,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 4595,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 4637,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 4643,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 4685,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 4691,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 4733,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 4739,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 4781,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 4787,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 4829,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 4835,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 4877,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 4883,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 4925,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 4931,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 4973,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 4979,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 5021,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 5027,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 5029,
+      "Duration": 72,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 1,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "GoldEffectClip",
+      "StartTime": 5029,
+      "Duration": 72,
+      "EffectType": 1
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 5075,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 5117,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 5123,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 5165,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 5171,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 5213,
+      "Duration": 37,
+      "ClassifierPath": "gold_burst.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.45,
+        "y": 0.88,
+        "z": 0.2
+      },
+      "TargetEnergy": 10.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 5219,
+      "Duration": 41,
+      "PictoPath": "pictos/gold_burst.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 5261,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 5267,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 5309,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 5315,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 5357,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 5363,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 5405,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 5411,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 5453,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 5459,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 5501,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 5507,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 5549,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 5555,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 5597,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 5603,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 5645,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 5651,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 5693,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 5699,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 5741,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 5747,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 5789,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 5795,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 5837,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 5843,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 5885,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 5891,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 5933,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 5939,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 5981,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 5987,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 6029,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 6035,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 6036,
+      "Duration": 72,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 1,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "GoldEffectClip",
+      "StartTime": 6036,
+      "Duration": 72,
+      "EffectType": 1
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 6083,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 6125,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 6131,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 6173,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 6179,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 6221,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 6227,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 6269,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 6275,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 6317,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 6323,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 6365,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 6371,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 6413,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 6419,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 6461,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 6467,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 6509,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 6515,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 6557,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 6563,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 6605,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 6611,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 6653,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 6659,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 6701,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 6707,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 6749,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 6755,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 6797,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 6803,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 6845,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 6851,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 6893,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 6899,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 6941,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 6947,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 6989,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 6995,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 7037,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 7043,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 7044,
+      "Duration": 72,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 1,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "GoldEffectClip",
+      "StartTime": 7044,
+      "Duration": 72,
+      "EffectType": 1
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 7091,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 7133,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 7139,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 7181,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 7187,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 7229,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 7235,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 7277,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 7283,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 7325,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 7331,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 7373,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 7379,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 7421,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 7427,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 7469,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 7475,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 7517,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 7523,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 7565,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 7571,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 7613,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 7619,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 7661,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 7667,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 7709,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 7715,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 7757,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 7763,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 7805,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 7811,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 7853,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 7859,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 7901,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 7907,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 7949,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 7955,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 7997,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 8003,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 8045,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 8051,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 8093,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 8099,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 8141,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 8147,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 8189,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 8195,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 8237,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 8243,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 8285,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 8291,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 8333,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 8339,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 8381,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 8387,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 8429,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 8435,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 8477,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 8483,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 8525,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 8531,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 8573,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 8579,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 8621,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 8627,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 8669,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 8675,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 8717,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 8723,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 8765,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 8771,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 8813,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 8819,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 8861,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 8867,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 8909,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 8915,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 8957,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 8963,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 9005,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 9011,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 9053,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 9059,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 9101,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 9107,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 9132,
+      "Duration": 72,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 1,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "GoldEffectClip",
+      "StartTime": 9132,
+      "Duration": 72,
+      "EffectType": 1
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 9155,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 9197,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 9203,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 9245,
+      "Duration": 37,
+      "ClassifierPath": "gold_burst.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.45,
+        "y": 0.88,
+        "z": 0.2
+      },
+      "TargetEnergy": 10.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 9251,
+      "Duration": 41,
+      "PictoPath": "pictos/gold_burst.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 9293,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 9299,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 9341,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 9347,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 9389,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 9395,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 9437,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 9443,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 9485,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 9491,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 9533,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 9539,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 9581,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 9587,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 9629,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 9635,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 9677,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 9683,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 9725,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 9731,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 9773,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 9779,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 9821,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 9827,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 9869,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 9875,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 9917,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 9923,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 9965,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 9971,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 10013,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 10019,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 10061,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 10067,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 10109,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 10115,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 10157,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 10163,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 10205,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 10211,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 10253,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 10259,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 10301,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 10307,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 10349,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 10355,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 10397,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 10403,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 10445,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 10451,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 10493,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 10499,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 10541,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 10547,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 10589,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 10595,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 10637,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 10643,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 10685,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 10691,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 10733,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 10739,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 10781,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 10787,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 10829,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 10835,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 10877,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 10883,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 10925,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 10931,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 10973,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 10979,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 11021,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 11027,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 11069,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 11075,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 11117,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 11123,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 11165,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 11171,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 11213,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 11219,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 11261,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 11267,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 11309,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 11315,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 11357,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 11363,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 11405,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 11411,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 11453,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 11459,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 11501,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 11507,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 11549,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 11555,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 11597,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 11603,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 11645,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 11651,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 11693,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 11699,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 11741,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 11747,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 11789,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 11795,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 11837,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 11843,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 11885,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 11891,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 11933,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 11939,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 11981,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 11987,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 12029,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 12035,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 12077,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 12083,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 12125,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 12131,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 12173,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 12179,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 12221,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 12227,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 12269,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 12275,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 12317,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 12323,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 12365,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 12371,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 12413,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 12419,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 12461,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 12467,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 12509,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 12515,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 12557,
+      "Duration": 37,
+      "ClassifierPath": "gold_burst.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.45,
+        "y": 0.88,
+        "z": 0.2
+      },
+      "TargetEnergy": 10.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 12563,
+      "Duration": 41,
+      "PictoPath": "pictos/gold_burst.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 12605,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 12611,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 12653,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 12659,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 12701,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 12707,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 12749,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 12755,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 12797,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 12803,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 12845,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 12851,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 12893,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 12899,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 12941,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 12947,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 12989,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 12995,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 13037,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 13043,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 13085,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 13091,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 13133,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 13139,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 13181,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 13187,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 13229,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 13235,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 13277,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 13283,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 13325,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 13331,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 13373,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 13379,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 13421,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 13427,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 13469,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 13475,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 13517,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 13523,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 13565,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 13571,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 13613,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 13619,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 13661,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 13667,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 13709,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 13715,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 13757,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 13763,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 13805,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 13811,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 13853,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 13859,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 13901,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 13907,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 13949,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 13955,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 13997,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 14003,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 14045,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 14051,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 14093,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 14099,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 14141,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 14147,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 14189,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 14195,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 14237,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 14243,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 14285,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 14291,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 14333,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 14339,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 14381,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 14387,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 14429,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 14435,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 14477,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 14483,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 14525,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 14531,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 14573,
+      "Duration": 37,
+      "ClassifierPath": "move_spin.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.75,
+        "y": 0.65,
+        "z": 0.25
+      },
+      "TargetEnergy": 7.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 14579,
+      "Duration": 41,
+      "PictoPath": "pictos/move_spin.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 14621,
+      "Duration": 37,
+      "ClassifierPath": "move_up.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.15,
+        "y": 1,
+        "z": 0.15
+      },
+      "TargetEnergy": 6.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 14627,
+      "Duration": 41,
+      "PictoPath": "pictos/move_up.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 14669,
+      "Duration": 37,
+      "ClassifierPath": "move_right.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 14675,
+      "Duration": 41,
+      "PictoPath": "pictos/move_right.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 14717,
+      "Duration": 37,
+      "ClassifierPath": "move_left.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -1,
+        "y": 0.2,
+        "z": 0.15
+      },
+      "TargetEnergy": 7.4
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 14723,
+      "Duration": 41,
+      "PictoPath": "pictos/move_left.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 14765,
+      "Duration": 37,
+      "ClassifierPath": "move_down.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0,
+        "y": -1,
+        "z": 0.25
+      },
+      "TargetEnergy": 8.2
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 14771,
+      "Duration": 41,
+      "PictoPath": "pictos/move_down.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 14813,
+      "Duration": 37,
+      "ClassifierPath": "move_wave.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": -0.65,
+        "y": 0.72,
+        "z": 0.2
+      },
+      "TargetEnergy": 6.9
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 14819,
+      "Duration": 41,
+      "PictoPath": "pictos/move_wave.svg"
+    },
+    {
+      "__class": "MotionClip",
+      "StartTime": 14861,
+      "Duration": 37,
+      "ClassifierPath": "move_punch.msm",
+      "GoldMove": 0,
+      "CoachId": 0,
+      "ExpectedDirection": {
+        "x": 0.2,
+        "y": 0.25,
+        "z": 1
+      },
+      "TargetEnergy": 8.8
+    },
+    {
+      "__class": "PictogramClip",
+      "StartTime": 14867,
+      "Duration": 41,
+      "PictoPath": "pictos/move_punch.svg"
+    }
+  ]
+}

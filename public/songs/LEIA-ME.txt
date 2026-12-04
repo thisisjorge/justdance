@@ -1,0 +1,47 @@
+===============================================================================
+JUST PARTY — Guia de Músicas (UbiArt Nativo & Vídeo Direto)
+===============================================================================
+
+Coloque cada música dentro de uma subpasta de `public/songs/`.
+O scanner `/api/songs` detecta automaticamente novos mapas sem reiniciar o servidor
+(basta clicar em "Reescanear Músicas" no carrossel da sala).
+
+-------------------------------------------------------------------------------
+MODO 1: UbiArt Completo (Arquivos extraídos de .ipk do JD 2017/2020/2022)
+-------------------------------------------------------------------------------
+Estrutura aceita (plana ou com subpastas originais do mapa):
+
+  public/songs/NomeDaMusica/
+    ├── nomedamusica.webm          (ou .mp4 — vídeo oficial da coreografia)
+    ├── nomedamusica.ogg           (ou .mp3 — áudio principal caso o .webm seja mudo)
+    ├── nomedamusica_preview.ogg   (opcional — preview ao passar o mouse no carrossel)
+    ├── nomedamusica_cover_generic.png (ou albumcoach.png — capa no carrossel)
+    ├── nomedamusica_tml_dance.dtape.ckd   (timeline com PictogramClip / MotionClip / GoldMove)
+    ├── nomedamusica_tml_karaoke.ktape.ckd (opcional — letras sincronizadas)
+    ├── nomedamusica_musictrack.tpl.ckd    (opcional — BPM e markers reais em 48kHz)
+    ├── songdesc.tpl.ckd                   (opcional — título, artista, dificuldade, coaches)
+    ├── pictos/
+    │   ├── move_01.png
+    │   └── ...
+    └── moves/                             (ou diretamente na raiz da subpasta)
+        ├── move_01.msm                    (assinatura binária MoveSpace da Ubisoft)
+        └── ...
+
+Obs.: Arquivos `.ckd` podem estar em JSON UTF-8 ou comprimidos em zlib; ambos são
+decodificados nativamente no servidor.
+
+-------------------------------------------------------------------------------
+MODO 2: Vídeo Direto (Pasta simples com .mp4 ou .webm)
+-------------------------------------------------------------------------------
+Se você quiser jogar com qualquer vídeo de coreografia sem os arquivos `.msm`/`.dtape`:
+
+  public/songs/MinhaCoreografia/
+    ├── coreografia.mp4            (ou .webm com áudio embutido)
+    └── capa.png                   (opcional — se omitida, a UI gera thumbnail do vídeo)
+
+O jogo carregará o vídeo em 60fps nativos com decodificação por hardware e gerará
+automaticamente uma timeline rítmica sincronizada à duração real do vídeo para
+pontuar via Webcam (MediaPipe) e Celular (DeviceMotion).
+
+Dica: Dentro da sala também há o botão "Abrir MP4/WebM do PC" para testar qualquer
+arquivo de vídeo instantaneamente sem nem copiar para esta pasta!

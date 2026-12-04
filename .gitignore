@@ -1,0 +1,45 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+
+# Next.js
+/.next/
+/out/
+/build
+
+# Environment variables
+.env
+.env*.local
+!.env.example
+!.env.local.example
+
+# Debug / Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.pem
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Heavy song media files (>100MB GitHub limit; re-downloaded via scripts/download-and-process.py)
+public/songs/**/*.mp4
+public/songs/**/*.webm
+public/songs/**/*.mp3
+public/songs/**/*.ogg
+public/songs/**/*.wav
+public/songs/**/.trim_*
+public/songs/**/.redownload*

@@ -1,0 +1,151 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #f5f8ff;
+  color: #10142a;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes jd-logo-pulse {
+  0%,
+  100% {
+    transform: scale(1) rotate(-0.8deg);
+  }
+  50% {
+    transform: scale(1.035) rotate(0.8deg);
+  }
+}
+
+@keyframes jd-light-wave {
+  0% {
+    transform: translate3d(-4%, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(4%, -2%, 0) scale(1.06);
+  }
+  100% {
+    transform: translate3d(-4%, 0, 0) scale(1);
+  }
+}
+
+@keyframes jd-rating-burst {
+  0% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.6);
+  }
+  22% {
+    opacity: 1;
+    transform: translateY(-2px) scale(1.22);
+  }
+  68% {
+    opacity: 1;
+    transform: translateY(-8px) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-22px) scale(0.92);
+  }
+}
+
+@keyframes jd-gold-wave {
+  0% {
+    opacity: 0.95;
+    transform: scale(0.5);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(2.1);
+  }
+}
+
+@keyframes jd-star-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.3) rotate(-25deg);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.28) rotate(8deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+@keyframes jd-confetti-fall {
+  0% {
+    opacity: 1;
+    transform: translateY(-20px) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(105vh) rotate(540deg);
+  }
+}
+
+@keyframes reaction-float {
+  0% {
+    opacity: 0;
+    transform: translateY(20px) scale(0.8);
+  }
+  18% {
+    opacity: 1;
+    transform: translateY(-10px) scale(1.1);
+  }
+  85% {
+    opacity: 1;
+    transform: translateY(-95px) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-130px) scale(0.9);
+  }
+}
+
+.animate-jd-logo {
+  animation: jd-logo-pulse 2.6s ease-in-out infinite;
+}
+
+.animate-jd-wave {
+  animation: jd-light-wave 11s ease-in-out infinite;
+}
+
+.animate-rating-pop {
+  animation: jd-rating-burst 1.15s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-gold-wave {
+  animation: jd-gold-wave 1.05s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+.animate-star-pop {
+  animation: jd-star-pop 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-confetti {
+  animation: jd-confetti-fall 3.8s linear infinite;
+}
+
+.animate-reaction-float {
+  animation: reaction-float 2.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
