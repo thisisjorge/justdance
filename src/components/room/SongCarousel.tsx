@@ -37,7 +37,7 @@ interface SongCarouselProps {
   onChangePlaylistFilter: (filter: PlaylistFilter) => void;
   onSelectSong: (song: UbiArtSong) => void;
   onDanceNow: (song: UbiArtSong) => void;
-  onOpenDownloader: () => void;
+  onOpenDownloader?: () => void;
   onOpenReplaceVideo?: (song: UbiArtSong) => void;
   fetchLeaderboard: (songId: string) => Promise<LeaderboardEntry[]>;
 }
@@ -274,14 +274,16 @@ export function SongCarousel({
           Clique abaixo para baixar qualquer música do Just Dance diretamente
           para o jogo.
         </p>
-        <button
-          type="button"
-          onClick={onOpenDownloader}
-          className="mt-6 flex items-center gap-2 rounded-full bg-gradient-to-r from-[#FF2E88] to-[#FF7A00] px-7 py-3.5 font-display text-sm font-black text-white shadow-lg"
-        >
-          <Plus className="h-4 w-4" />
-          Baixar Música Agora
-        </button>
+        {onOpenDownloader && (
+          <button
+            type="button"
+            onClick={onOpenDownloader}
+            className="mt-6 flex items-center gap-2 rounded-full bg-gradient-to-r from-[#FF2E88] to-[#FF7A00] px-7 py-3.5 font-display text-sm font-black text-white shadow-lg"
+          >
+            <Plus className="h-4 w-4" />
+            Baixar Música Agora
+          </button>
+        )}
       </div>
     );
   }
@@ -539,18 +541,20 @@ export function SongCarousel({
                 />
               </div>
 
-              <button
-                type="button"
-                onClick={() => {
-                  soundEngine.unlock();
-                  soundEngine.playMenuNavigate();
-                  onOpenDownloader();
-                }}
-                className="flex items-center gap-1 rounded-full border border-[#00E5FF]/60 bg-[#00E5FF]/20 px-3.5 py-1.5 text-xs font-extrabold text-[#00E5FF] backdrop-blur transition hover:bg-[#00E5FF]/30"
-              >
-                <Plus className="h-3.5 w-3.5" />
-                Baixar Música
-              </button>
+              {onOpenDownloader && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    soundEngine.unlock();
+                    soundEngine.playMenuNavigate();
+                    onOpenDownloader();
+                  }}
+                  className="flex items-center gap-1 rounded-full border border-[#00E5FF]/60 bg-[#00E5FF]/20 px-3.5 py-1.5 text-xs font-extrabold text-[#00E5FF] backdrop-blur transition hover:bg-[#00E5FF]/30"
+                >
+                  <Plus className="h-3.5 w-3.5" />
+                  Baixar Música
+                </button>
+              )}
             </div>
           </div>
 

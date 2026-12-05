@@ -78,6 +78,7 @@ export function RoomClient({ roomCode }: RoomClientProps) {
 
   const [songs, setSongs] = useState<UbiArtSong[]>([]);
   const [songsLoading, setSongsLoading] = useState(true);
+  const [localToolsAvailable, setLocalToolsAvailable] = useState(false);
   const [selectedSongId, setSelectedSongId] = useState<string | null>(null);
   const [playlistFilter, setPlaylistFilter] = useState<PlaylistFilter>("all");
 
@@ -162,8 +163,12 @@ export function RoomClient({ roomCode }: RoomClientProps) {
     setSongsLoading(true);
     try {
       const res = await fetch("/api/songs", { cache: "no-store" });
-      const data = (await res.json()) as { songs?: UbiArtSong[] };
+      const data = (await res.json()) as {
+        songs?: UbiArtSong[];
+        localToolsAvailable?: boolean;
+      };
       const fetched = Array.isArray(data.songs) ? data.songs : [];
+      setLocalToolsAvailable(Boolean(data.localToolsAvailable));
       setSongs((prev) => {
         const localOnly = prev.filter((s) => s.videoUrl.startsWith("blob:"));
         return [...fetched, ...localOnly];
@@ -901,8 +906,14 @@ export function RoomClient({ roomCode }: RoomClientProps) {
                 }
                 setPhase("coach-select");
               }}
-              onOpenDownloader={() => setShowDownloader(true)}
-              onOpenReplaceVideo={(song) => setReplaceVideoTarget(song)}
+              onOpenDownloader={
+                localToolsAvailable ? () => setShowDownloader(true) : undefined
+              }
+              onOpenReplaceVideo={
+                localToolsAvailable
+                  ? (song) => setReplaceVideoTarget(song)
+                  : undefined
+              }
               fetchLeaderboard={realtime.fetchSongLeaderboard}
             />
           )}
@@ -1041,7 +1052,9 @@ export function RoomClient({ roomCode }: RoomClientProps) {
             }
           }}
           onOpenReplaceVideo={
-            selectedSong && !selectedSong.videoUrl.startsWith("blob:")
+            localToolsAvailable &&
+            selectedSong &&
+            !selectedSong.videoUrl.startsWith("blob:")
               ? () => setReplaceVideoTarget(selectedSong)
               : undefined
           }

@@ -1,4 +1,3 @@
-import { spawn } from "node:child_process";
 import path from "node:path";
 import { NextResponse } from "next/server";
 
@@ -37,11 +36,12 @@ function isValidYoutubeUrl(raw: string): boolean {
   }
 }
 
-function runReplacePipeline(
+async function runReplacePipeline(
   slug: string,
   url: string,
   timeoutMs = 360000
 ): Promise<ReplacePipelineResult> {
+  const { spawn } = await import("node:child_process");
   return new Promise((resolve, reject) => {
     const scriptPath = path.join(
       process.cwd(),
@@ -108,6 +108,21 @@ function runReplacePipeline(
 }
 
 export async function POST(req: Request) {
+  const isLocalDev =
+    process.env.NODE_ENV === "development" &&
+    !process.env.NEXT_PUBLIC_MEDIA_BASE_URL &&
+    !process.env.CF_PAGES;
+
+  if (!isLocalDev) {
+    return NextResponse.json(
+      {
+        error:
+          "A troca de vídeo por link do YouTube (Python/yt-dlp/ffmpeg) está disponível apenas rodando localmente (npm run dev). Após trocar localmente, execute `npm run catalog:build && npm run sync:r2`.",
+      },
+      { status: 501 }
+    );
+  }
+
   try {
     const body = (await req.json()) as ReplaceBody;
     const slug = (body.slug || "").trim();

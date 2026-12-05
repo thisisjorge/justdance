@@ -1,0 +1,3588 @@
+{
+  "generatedAt": "2026-12-05T00:01:19.452Z",
+  "count": 27,
+  "songs": [
+    {
+      "id": "animals",
+      "folderName": "animals",
+      "sourceMode": "video-direct",
+      "title": "Animals",
+      "artist": "Martin Garrix",
+      "bpm": 128,
+      "durationMs": 181214,
+      "coachCount": 2,
+      "difficulty": "Extremo",
+      "difficultyLevel": 4,
+      "year": 2016,
+      "accentColor": "#FF2E88",
+      "secondaryColor": "#7A2BFF",
+      "coverUrl": "/songs/animals/cover.jpg",
+      "videoUrl": "/songs/animals/video.mp4",
+      "audioUrl": null,
+      "previewAudioUrl": null,
+      "poseTrackUrl": "/songs/animals/pose_track.json",
+      "dtapeUrl": "/songs/animals/dtape.json",
+      "hasPoseTrack": true,
+      "hasRealUbiArtTape": false,
+      "hasMsmData": false,
+      "pictograms": [
+        {
+          "id": "picto-0",
+          "timeMs": 3000,
+          "durationMs": 2500,
+          "name": "gold_burst",
+          "imageUrl": "/songs/animals/pictos/gold_burst.svg"
+        },
+        {
+          "id": "picto-1",
+          "timeMs": 7000,
+          "durationMs": 2500,
+          "name": "move_down",
+          "imageUrl": "/songs/animals/pictos/move_down.svg"
+        },
+        {
+          "id": "picto-2",
+          "timeMs": 11000,
+          "durationMs": 2500,
+          "name": "move_left",
+          "imageUrl": "/songs/animals/pictos/move_left.svg"
+        },
+        {
+          "id": "picto-3",
+          "timeMs": 15000,
+          "durationMs": 2500,
+          "name": "move_punch",
+          "imageUrl": "/songs/animals/pictos/move_punch.svg"
+        },
+        {
+          "id": "picto-4",
+          "timeMs": 19000,
+          "durationMs": 2500,
+          "name": "move_right",
+          "imageUrl": "/songs/animals/pictos/move_right.svg"
+        },
+        {
+          "id": "picto-5",
+          "timeMs": 23000,
+          "durationMs": 2500,
+          "name": "move_spin",
+          "imageUrl": "/songs/animals/pictos/move_spin.svg"
+        },
+        {
+          "id": "picto-6",
+          "timeMs": 27000,
+          "durationMs": 2500,
+          "name": "move_up",
+          "imageUrl": "/songs/animals/pictos/move_up.svg"
+        },
+        {
+          "id": "picto-7",
+          "timeMs": 31000,
+          "durationMs": 2500,
+          "name": "move_wave",
+          "imageUrl": "/songs/animals/pictos/move_wave.svg"
+        }
+      ],
+      "goldMoves": [
+        {
+          "id": "gold-1",
+          "startMs": 13854,
+          "endMs": 15260,
+          "name": "Gold Move #1",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-2",
+          "startMs": 63064,
+          "endMs": 64470,
+          "name": "Gold Move #2",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-3",
+          "startMs": 92590,
+          "endMs": 93996,
+          "name": "Gold Move #3",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-4",
+          "startMs": 144612,
+          "endMs": 146018,
+          "name": "Gold Move #4",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        }
+      ],
+      "moveSpaceCurves": [],
+      "lyrics": []
+    },
+    {
+      "id": "applause",
+      "folderName": "applause",
+      "sourceMode": "video-direct",
+      "title": "Applause",
+      "artist": "Lady Gaga",
+      "bpm": 140,
+      "durationMs": 188588,
+      "coachCount": 1,
+      "difficulty": "Intenso",
+      "difficultyLevel": 3,
+      "year": 2014,
+      "accentColor": "#00C2FF",
+      "secondaryColor": "#FF1E8A",
+      "coverUrl": "/songs/applause/cover.jpg",
+      "videoUrl": "/songs/applause/video.mp4",
+      "audioUrl": null,
+      "previewAudioUrl": null,
+      "poseTrackUrl": "/songs/applause/pose_track.json",
+      "dtapeUrl": "/songs/applause/dtape.json",
+      "hasPoseTrack": true,
+      "hasRealUbiArtTape": false,
+      "hasMsmData": false,
+      "pictograms": [
+        {
+          "id": "picto-0",
+          "timeMs": 3000,
+          "durationMs": 2500,
+          "name": "gold_burst",
+          "imageUrl": "/songs/applause/pictos/gold_burst.svg"
+        },
+        {
+          "id": "picto-1",
+          "timeMs": 7000,
+          "durationMs": 2500,
+          "name": "move_down",
+          "imageUrl": "/songs/applause/pictos/move_down.svg"
+        },
+        {
+          "id": "picto-2",
+          "timeMs": 11000,
+          "durationMs": 2500,
+          "name": "move_left",
+          "imageUrl": "/songs/applause/pictos/move_left.svg"
+        },
+        {
+          "id": "picto-3",
+          "timeMs": 15000,
+          "durationMs": 2500,
+          "name": "move_punch",
+          "imageUrl": "/songs/applause/pictos/move_punch.svg"
+        },
+        {
+          "id": "picto-4",
+          "timeMs": 19000,
+          "durationMs": 2500,
+          "name": "move_right",
+          "imageUrl": "/songs/applause/pictos/move_right.svg"
+        },
+        {
+          "id": "picto-5",
+          "timeMs": 23000,
+          "durationMs": 2500,
+          "name": "move_spin",
+          "imageUrl": "/songs/applause/pictos/move_spin.svg"
+        },
+        {
+          "id": "picto-6",
+          "timeMs": 27000,
+          "durationMs": 2500,
+          "name": "move_up",
+          "imageUrl": "/songs/applause/pictos/move_up.svg"
+        },
+        {
+          "id": "picto-7",
+          "timeMs": 31000,
+          "durationMs": 2500,
+          "name": "move_wave",
+          "imageUrl": "/songs/applause/pictos/move_wave.svg"
+        }
+      ],
+      "goldMoves": [
+        {
+          "id": "gold-1",
+          "startMs": 49192,
+          "endMs": 50906,
+          "name": "Gold Move #1",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-2",
+          "startMs": 117752,
+          "endMs": 119466,
+          "name": "Gold Move #2",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-3",
+          "startMs": 150318,
+          "endMs": 152032,
+          "name": "Gold Move #3",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-4",
+          "startMs": 170886,
+          "endMs": 172600,
+          "name": "Gold Move #4",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        }
+      ],
+      "moveSpaceCurves": [],
+      "lyrics": []
+    },
+    {
+      "id": "bad-romance",
+      "folderName": "bad-romance",
+      "sourceMode": "video-direct",
+      "title": "Bad Romance",
+      "artist": "Lady Gaga",
+      "bpm": 119,
+      "durationMs": 335650,
+      "coachCount": 1,
+      "difficulty": "Intenso",
+      "difficultyLevel": 3,
+      "year": 2015,
+      "accentColor": "#C800FF",
+      "secondaryColor": "#FF1E6E",
+      "coverUrl": "/songs/bad-romance/cover.jpg",
+      "videoUrl": "/songs/bad-romance/video.mp4",
+      "audioUrl": null,
+      "previewAudioUrl": null,
+      "poseTrackUrl": "/songs/bad-romance/pose_track.json",
+      "dtapeUrl": "/songs/bad-romance/dtape.json",
+      "hasPoseTrack": true,
+      "hasRealUbiArtTape": false,
+      "hasMsmData": false,
+      "pictograms": [
+        {
+          "id": "picto-0",
+          "timeMs": 3000,
+          "durationMs": 2500,
+          "name": "gold_burst",
+          "imageUrl": "/songs/bad-romance/pictos/gold_burst.svg"
+        },
+        {
+          "id": "picto-1",
+          "timeMs": 7000,
+          "durationMs": 2500,
+          "name": "move_down",
+          "imageUrl": "/songs/bad-romance/pictos/move_down.svg"
+        },
+        {
+          "id": "picto-2",
+          "timeMs": 11000,
+          "durationMs": 2500,
+          "name": "move_left",
+          "imageUrl": "/songs/bad-romance/pictos/move_left.svg"
+        },
+        {
+          "id": "picto-3",
+          "timeMs": 15000,
+          "durationMs": 2500,
+          "name": "move_punch",
+          "imageUrl": "/songs/bad-romance/pictos/move_punch.svg"
+        },
+        {
+          "id": "picto-4",
+          "timeMs": 19000,
+          "durationMs": 2500,
+          "name": "move_right",
+          "imageUrl": "/songs/bad-romance/pictos/move_right.svg"
+        },
+        {
+          "id": "picto-5",
+          "timeMs": 23000,
+          "durationMs": 2500,
+          "name": "move_spin",
+          "imageUrl": "/songs/bad-romance/pictos/move_spin.svg"
+        },
+        {
+          "id": "picto-6",
+          "timeMs": 27000,
+          "durationMs": 2500,
+          "name": "move_up",
+          "imageUrl": "/songs/bad-romance/pictos/move_up.svg"
+        },
+        {
+          "id": "picto-7",
+          "timeMs": 31000,
+          "durationMs": 2500,
+          "name": "move_wave",
+          "imageUrl": "/songs/bad-romance/pictos/move_wave.svg"
+        }
+      ],
+      "goldMoves": [
+        {
+          "id": "gold-1",
+          "startMs": 49616,
+          "endMs": 51129,
+          "name": "Gold Move #1",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-2",
+          "startMs": 79876,
+          "endMs": 81389,
+          "name": "Gold Move #2",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-3",
+          "startMs": 120727,
+          "endMs": 122240,
+          "name": "Gold Move #3",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-4",
+          "startMs": 149474,
+          "endMs": 150987,
+          "name": "Gold Move #4",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        }
+      ],
+      "moveSpaceCurves": [],
+      "lyrics": []
+    },
+    {
+      "id": "bang-bang",
+      "folderName": "bang-bang",
+      "sourceMode": "video-direct",
+      "title": "Bang Bang",
+      "artist": "Jessie J, Ariana Grande & Nicki Minaj",
+      "bpm": 150,
+      "durationMs": 193393,
+      "coachCount": 3,
+      "difficulty": "Intenso",
+      "difficultyLevel": 3,
+      "year": 2015,
+      "accentColor": "#FF1E8A",
+      "secondaryColor": "#00C2FF",
+      "coverUrl": "/songs/bang-bang/cover.jpg",
+      "videoUrl": "/songs/bang-bang/video.mp4",
+      "audioUrl": null,
+      "previewAudioUrl": null,
+      "poseTrackUrl": "/songs/bang-bang/pose_track.json",
+      "dtapeUrl": "/songs/bang-bang/dtape.json",
+      "hasPoseTrack": true,
+      "hasRealUbiArtTape": false,
+      "hasMsmData": false,
+      "pictograms": [
+        {
+          "id": "picto-0",
+          "timeMs": 3000,
+          "durationMs": 2500,
+          "name": "gold_burst",
+          "imageUrl": "/songs/bang-bang/pictos/gold_burst.svg"
+        },
+        {
+          "id": "picto-1",
+          "timeMs": 7000,
+          "durationMs": 2500,
+          "name": "move_down",
+          "imageUrl": "/songs/bang-bang/pictos/move_down.svg"
+        },
+        {
+          "id": "picto-2",
+          "timeMs": 11000,
+          "durationMs": 2500,
+          "name": "move_left",
+          "imageUrl": "/songs/bang-bang/pictos/move_left.svg"
+        },
+        {
+          "id": "picto-3",
+          "timeMs": 15000,
+          "durationMs": 2500,
+          "name": "move_punch",
+          "imageUrl": "/songs/bang-bang/pictos/move_punch.svg"
+        },
+        {
+          "id": "picto-4",
+          "timeMs": 19000,
+          "durationMs": 2500,
+          "name": "move_right",
+          "imageUrl": "/songs/bang-bang/pictos/move_right.svg"
+        },
+        {
+          "id": "picto-5",
+          "timeMs": 23000,
+          "durationMs": 2500,
+          "name": "move_spin",
+          "imageUrl": "/songs/bang-bang/pictos/move_spin.svg"
+        },
+        {
+          "id": "picto-6",
+          "timeMs": 27000,
+          "durationMs": 2500,
+          "name": "move_up",
+          "imageUrl": "/songs/bang-bang/pictos/move_up.svg"
+        },
+        {
+          "id": "picto-7",
+          "timeMs": 31000,
+          "durationMs": 2500,
+          "name": "move_wave",
+          "imageUrl": "/songs/bang-bang/pictos/move_wave.svg"
+        }
+      ],
+      "goldMoves": [
+        {
+          "id": "gold-1",
+          "startMs": 17200,
+          "endMs": 18800,
+          "name": "Gold Move #1",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-2",
+          "startMs": 63600,
+          "endMs": 65200,
+          "name": "Gold Move #2",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-3",
+          "startMs": 121200,
+          "endMs": 122800,
+          "name": "Gold Move #3",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-4",
+          "startMs": 142000,
+          "endMs": 143600,
+          "name": "Gold Move #4",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        }
+      ],
+      "moveSpaceCurves": [],
+      "lyrics": []
+    },
+    {
+      "id": "blinding-lights",
+      "folderName": "blinding-lights",
+      "sourceMode": "video-direct",
+      "title": "Blinding Lights",
+      "artist": "The Weeknd",
+      "bpm": 171,
+      "durationMs": 213283,
+      "coachCount": 1,
+      "difficulty": "Intenso",
+      "difficultyLevel": 3,
+      "year": 2021,
+      "accentColor": "#FF1E4D",
+      "secondaryColor": "#FFD000",
+      "coverUrl": "/songs/blinding-lights/cover.jpg",
+      "videoUrl": "/songs/blinding-lights/video.mp4",
+      "audioUrl": null,
+      "previewAudioUrl": null,
+      "poseTrackUrl": "/songs/blinding-lights/pose_track.json",
+      "dtapeUrl": "/songs/blinding-lights/dtape.json",
+      "hasPoseTrack": true,
+      "hasRealUbiArtTape": false,
+      "hasMsmData": false,
+      "pictograms": [
+        {
+          "id": "picto-0",
+          "timeMs": 3000,
+          "durationMs": 2500,
+          "name": "gold_burst",
+          "imageUrl": "/songs/blinding-lights/pictos/gold_burst.svg"
+        },
+        {
+          "id": "picto-1",
+          "timeMs": 7000,
+          "durationMs": 2500,
+          "name": "move_down",
+          "imageUrl": "/songs/blinding-lights/pictos/move_down.svg"
+        },
+        {
+          "id": "picto-2",
+          "timeMs": 11000,
+          "durationMs": 2500,
+          "name": "move_left",
+          "imageUrl": "/songs/blinding-lights/pictos/move_left.svg"
+        },
+        {
+          "id": "picto-3",
+          "timeMs": 15000,
+          "durationMs": 2500,
+          "name": "move_punch",
+          "imageUrl": "/songs/blinding-lights/pictos/move_punch.svg"
+        },
+        {
+          "id": "picto-4",
+          "timeMs": 19000,
+          "durationMs": 2500,
+          "name": "move_right",
+          "imageUrl": "/songs/blinding-lights/pictos/move_right.svg"
+        },
+        {
+          "id": "picto-5",
+          "timeMs": 23000,
+          "durationMs": 2500,
+          "name": "move_spin",
+          "imageUrl": "/songs/blinding-lights/pictos/move_spin.svg"
+        },
+        {
+          "id": "picto-6",
+          "timeMs": 27000,
+          "durationMs": 2500,
+          "name": "move_up",
+          "imageUrl": "/songs/blinding-lights/pictos/move_up.svg"
+        },
+        {
+          "id": "picto-7",
+          "timeMs": 31000,
+          "durationMs": 2500,
+          "name": "move_wave",
+          "imageUrl": "/songs/blinding-lights/pictos/move_wave.svg"
+        }
+      ],
+      "goldMoves": [
+        {
+          "id": "gold-1",
+          "startMs": 112116,
+          "endMs": 113520,
+          "name": "Gold Move #1",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-2",
+          "startMs": 130368,
+          "endMs": 131772,
+          "name": "Gold Move #2",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-3",
+          "startMs": 172488,
+          "endMs": 173892,
+          "name": "Gold Move #3",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-4",
+          "startMs": 199164,
+          "endMs": 200568,
+          "name": "Gold Move #4",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        }
+      ],
+      "moveSpaceCurves": [],
+      "lyrics": []
+    },
+    {
+      "id": "bostologia",
+      "folderName": "bostologia",
+      "sourceMode": "video-direct",
+      "title": "Bostologia",
+      "artist": "Goat Singer ft. Marco Girl",
+      "bpm": 130,
+      "durationMs": 217700,
+      "coachCount": 1,
+      "difficulty": "Médio",
+      "difficultyLevel": 2,
+      "year": 2026,
+      "secret": true,
+      "secretCode": "bostologia",
+      "edition": "SECRET EDITION",
+      "accentColor": "#FFD426",
+      "secondaryColor": "#FF2E88",
+      "coverUrl": "/songs/bostologia/cover.jpg",
+      "videoUrl": "/songs/bostologia/video.mp4",
+      "audioUrl": "/songs/bostologia/audio.mp3",
+      "previewAudioUrl": "/songs/bostologia/preview.mp3",
+      "poseTrackUrl": "/songs/bostologia/pose_track.json",
+      "dtapeUrl": "/songs/bostologia/dtape.json",
+      "hasPoseTrack": true,
+      "hasRealUbiArtTape": false,
+      "hasMsmData": false,
+      "pictograms": [
+        {
+          "id": "picto-0",
+          "timeMs": 3000,
+          "durationMs": 2500,
+          "name": "gold_burst",
+          "imageUrl": "/songs/bostologia/pictos/gold_burst.svg"
+        },
+        {
+          "id": "picto-1",
+          "timeMs": 7000,
+          "durationMs": 2500,
+          "name": "move_down",
+          "imageUrl": "/songs/bostologia/pictos/move_down.svg"
+        },
+        {
+          "id": "picto-2",
+          "timeMs": 11000,
+          "durationMs": 2500,
+          "name": "move_left",
+          "imageUrl": "/songs/bostologia/pictos/move_left.svg"
+        },
+        {
+          "id": "picto-3",
+          "timeMs": 15000,
+          "durationMs": 2500,
+          "name": "move_right",
+          "imageUrl": "/songs/bostologia/pictos/move_right.svg"
+        },
+        {
+          "id": "picto-4",
+          "timeMs": 19000,
+          "durationMs": 2500,
+          "name": "move_up",
+          "imageUrl": "/songs/bostologia/pictos/move_up.svg"
+        }
+      ],
+      "goldMoves": [
+        {
+          "id": "gold-1",
+          "startMs": 52650,
+          "endMs": 54496,
+          "name": "Gold Move #1",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-2",
+          "startMs": 108030,
+          "endMs": 109876,
+          "name": "Gold Move #2",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-3",
+          "startMs": 143104,
+          "endMs": 144950,
+          "name": "Gold Move #3",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-4",
+          "startMs": 202176,
+          "endMs": 204022,
+          "name": "Gold Move #4",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        }
+      ],
+      "moveSpaceCurves": [],
+      "lyrics": []
+    },
+    {
+      "id": "call-me-maybe",
+      "folderName": "call-me-maybe",
+      "sourceMode": "video-direct",
+      "title": "Call Me Maybe",
+      "artist": "Carly Rae Jepsen",
+      "bpm": 120,
+      "durationMs": 271183,
+      "coachCount": 1,
+      "difficulty": "Fácil",
+      "difficultyLevel": 1,
+      "year": 2013,
+      "accentColor": "#FF4D8D",
+      "secondaryColor": "#00E5FF",
+      "coverUrl": "/songs/call-me-maybe/cover.jpg",
+      "videoUrl": "/songs/call-me-maybe/video.mp4",
+      "audioUrl": null,
+      "previewAudioUrl": null,
+      "poseTrackUrl": "/songs/call-me-maybe/pose_track.json",
+      "dtapeUrl": "/songs/call-me-maybe/dtape.json",
+      "hasPoseTrack": true,
+      "hasRealUbiArtTape": false,
+      "hasMsmData": false,
+      "pictograms": [
+        {
+          "id": "picto-0",
+          "timeMs": 3000,
+          "durationMs": 2500,
+          "name": "gold_burst",
+          "imageUrl": "/songs/call-me-maybe/pictos/gold_burst.svg"
+        },
+        {
+          "id": "picto-1",
+          "timeMs": 7000,
+          "durationMs": 2500,
+          "name": "move_down",
+          "imageUrl": "/songs/call-me-maybe/pictos/move_down.svg"
+        },
+        {
+          "id": "picto-2",
+          "timeMs": 11000,
+          "durationMs": 2500,
+          "name": "move_left",
+          "imageUrl": "/songs/call-me-maybe/pictos/move_left.svg"
+        },
+        {
+          "id": "picto-3",
+          "timeMs": 15000,
+          "durationMs": 2500,
+          "name": "move_punch",
+          "imageUrl": "/songs/call-me-maybe/pictos/move_punch.svg"
+        },
+        {
+          "id": "picto-4",
+          "timeMs": 19000,
+          "durationMs": 2500,
+          "name": "move_right",
+          "imageUrl": "/songs/call-me-maybe/pictos/move_right.svg"
+        },
+        {
+          "id": "picto-5",
+          "timeMs": 23000,
+          "durationMs": 2500,
+          "name": "move_spin",
+          "imageUrl": "/songs/call-me-maybe/pictos/move_spin.svg"
+        },
+        {
+          "id": "picto-6",
+          "timeMs": 27000,
+          "durationMs": 2500,
+          "name": "move_up",
+          "imageUrl": "/songs/call-me-maybe/pictos/move_up.svg"
+        },
+        {
+          "id": "picto-7",
+          "timeMs": 31000,
+          "durationMs": 2500,
+          "name": "move_wave",
+          "imageUrl": "/songs/call-me-maybe/pictos/move_wave.svg"
+        }
+      ],
+      "goldMoves": [
+        {
+          "id": "gold-1",
+          "startMs": 32700,
+          "endMs": 34200,
+          "name": "Gold Move #1",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-2",
+          "startMs": 64200,
+          "endMs": 65700,
+          "name": "Gold Move #2",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-3",
+          "startMs": 127200,
+          "endMs": 128700,
+          "name": "Gold Move #3",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-4",
+          "startMs": 148200,
+          "endMs": 149700,
+          "name": "Gold Move #4",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        }
+      ],
+      "moveSpaceCurves": [],
+      "lyrics": []
+    },
+    {
+      "id": "daddy-cool",
+      "folderName": "daddy-cool",
+      "sourceMode": "video-direct",
+      "title": "Daddy Cool",
+      "artist": "Boney M.",
+      "bpm": 124,
+      "durationMs": 202469,
+      "coachCount": 1,
+      "difficulty": "Médio",
+      "difficultyLevel": 2,
+      "year": 2018,
+      "accentColor": "#38BDF8",
+      "secondaryColor": "#FFD000",
+      "coverUrl": "/songs/daddy-cool/cover.jpg",
+      "videoUrl": "/songs/daddy-cool/video.mp4",
+      "audioUrl": null,
+      "previewAudioUrl": null,
+      "poseTrackUrl": "/songs/daddy-cool/pose_track.json",
+      "dtapeUrl": "/songs/daddy-cool/dtape.json",
+      "hasPoseTrack": true,
+      "hasRealUbiArtTape": false,
+      "hasMsmData": false,
+      "pictograms": [
+        {
+          "id": "picto-0",
+          "timeMs": 3000,
+          "durationMs": 2500,
+          "name": "gold_burst",
+          "imageUrl": "/songs/daddy-cool/pictos/gold_burst.svg"
+        },
+        {
+          "id": "picto-1",
+          "timeMs": 7000,
+          "durationMs": 2500,
+          "name": "move_down",
+          "imageUrl": "/songs/daddy-cool/pictos/move_down.svg"
+        },
+        {
+          "id": "picto-2",
+          "timeMs": 11000,
+          "durationMs": 2500,
+          "name": "move_left",
+          "imageUrl": "/songs/daddy-cool/pictos/move_left.svg"
+        },
+        {
+          "id": "picto-3",
+          "timeMs": 15000,
+          "durationMs": 2500,
+          "name": "move_punch",
+          "imageUrl": "/songs/daddy-cool/pictos/move_punch.svg"
+        },
+        {
+          "id": "picto-4",
+          "timeMs": 19000,
+          "durationMs": 2500,
+          "name": "move_right",
+          "imageUrl": "/songs/daddy-cool/pictos/move_right.svg"
+        },
+        {
+          "id": "picto-5",
+          "timeMs": 23000,
+          "durationMs": 2500,
+          "name": "move_spin",
+          "imageUrl": "/songs/daddy-cool/pictos/move_spin.svg"
+        },
+        {
+          "id": "picto-6",
+          "timeMs": 27000,
+          "durationMs": 2500,
+          "name": "move_up",
+          "imageUrl": "/songs/daddy-cool/pictos/move_up.svg"
+        },
+        {
+          "id": "picto-7",
+          "timeMs": 31000,
+          "durationMs": 2500,
+          "name": "move_wave",
+          "imageUrl": "/songs/daddy-cool/pictos/move_wave.svg"
+        }
+      ],
+      "goldMoves": [
+        {
+          "id": "gold-1",
+          "startMs": 25884,
+          "endMs": 27336,
+          "name": "Gold Move #1",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-2",
+          "startMs": 75252,
+          "endMs": 76704,
+          "name": "Gold Move #2",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-3",
+          "startMs": 114456,
+          "endMs": 115908,
+          "name": "Gold Move #3",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-4",
+          "startMs": 153660,
+          "endMs": 155112,
+          "name": "Gold Move #4",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        }
+      ],
+      "moveSpaceCurves": [],
+      "lyrics": []
+    },
+    {
+      "id": "despacito",
+      "folderName": "despacito",
+      "sourceMode": "video-direct",
+      "title": "Despacito",
+      "artist": "Luis Fonsi & Daddy Yankee",
+      "bpm": 89,
+      "durationMs": 220454,
+      "coachCount": 4,
+      "difficulty": "Médio",
+      "difficultyLevel": 2,
+      "year": 2018,
+      "accentColor": "#FF7A00",
+      "secondaryColor": "#FF2E88",
+      "coverUrl": "/songs/despacito/cover.jpg",
+      "videoUrl": "/songs/despacito/video.mp4",
+      "audioUrl": null,
+      "previewAudioUrl": null,
+      "poseTrackUrl": "/songs/despacito/pose_track.json",
+      "dtapeUrl": "/songs/despacito/dtape.json",
+      "hasPoseTrack": true,
+      "hasRealUbiArtTape": false,
+      "hasMsmData": false,
+      "pictograms": [
+        {
+          "id": "picto-0",
+          "timeMs": 3000,
+          "durationMs": 2500,
+          "name": "gold_burst",
+          "imageUrl": "/songs/despacito/pictos/gold_burst.svg"
+        },
+        {
+          "id": "picto-1",
+          "timeMs": 7000,
+          "durationMs": 2500,
+          "name": "move_down",
+          "imageUrl": "/songs/despacito/pictos/move_down.svg"
+        },
+        {
+          "id": "picto-2",
+          "timeMs": 11000,
+          "durationMs": 2500,
+          "name": "move_left",
+          "imageUrl": "/songs/despacito/pictos/move_left.svg"
+        },
+        {
+          "id": "picto-3",
+          "timeMs": 15000,
+          "durationMs": 2500,
+          "name": "move_punch",
+          "imageUrl": "/songs/despacito/pictos/move_punch.svg"
+        },
+        {
+          "id": "picto-4",
+          "timeMs": 19000,
+          "durationMs": 2500,
+          "name": "move_right",
+          "imageUrl": "/songs/despacito/pictos/move_right.svg"
+        },
+        {
+          "id": "picto-5",
+          "timeMs": 23000,
+          "durationMs": 2500,
+          "name": "move_spin",
+          "imageUrl": "/songs/despacito/pictos/move_spin.svg"
+        },
+        {
+          "id": "picto-6",
+          "timeMs": 27000,
+          "durationMs": 2500,
+          "name": "move_up",
+          "imageUrl": "/songs/despacito/pictos/move_up.svg"
+        },
+        {
+          "id": "picto-7",
+          "timeMs": 31000,
+          "durationMs": 2500,
+          "name": "move_wave",
+          "imageUrl": "/songs/despacito/pictos/move_wave.svg"
+        }
+      ],
+      "goldMoves": [
+        {
+          "id": "gold-1",
+          "startMs": 35200,
+          "endMs": 37200,
+          "name": "Gold Move #1",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-2",
+          "startMs": 69200,
+          "endMs": 71200,
+          "name": "Gold Move #2",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-3",
+          "startMs": 135200,
+          "endMs": 137200,
+          "name": "Gold Move #3",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-4",
+          "startMs": 157200,
+          "endMs": 159200,
+          "name": "Gold Move #4",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        }
+      ],
+      "moveSpaceCurves": [],
+      "lyrics": []
+    },
+    {
+      "id": "gangnam-style",
+      "folderName": "gangnam-style",
+      "sourceMode": "video-direct",
+      "title": "Gangnam Style",
+      "artist": "PSY",
+      "bpm": 132,
+      "durationMs": 226226,
+      "coachCount": 2,
+      "difficulty": "Intenso",
+      "difficultyLevel": 3,
+      "year": 2013,
+      "accentColor": "#00B8FF",
+      "secondaryColor": "#FFD426",
+      "coverUrl": "/songs/gangnam-style/cover.jpg",
+      "videoUrl": "/songs/gangnam-style/video.mp4",
+      "audioUrl": null,
+      "previewAudioUrl": null,
+      "poseTrackUrl": "/songs/gangnam-style/pose_track.json",
+      "dtapeUrl": "/songs/gangnam-style/dtape.json",
+      "hasPoseTrack": true,
+      "hasRealUbiArtTape": false,
+      "hasMsmData": false,
+      "pictograms": [
+        {
+          "id": "picto-0",
+          "timeMs": 3000,
+          "durationMs": 2500,
+          "name": "gold_burst",
+          "imageUrl": "/songs/gangnam-style/pictos/gold_burst.svg"
+        },
+        {
+          "id": "picto-1",
+          "timeMs": 7000,
+          "durationMs": 2500,
+          "name": "move_down",
+          "imageUrl": "/songs/gangnam-style/pictos/move_down.svg"
+        },
+        {
+          "id": "picto-2",
+          "timeMs": 11000,
+          "durationMs": 2500,
+          "name": "move_left",
+          "imageUrl": "/songs/gangnam-style/pictos/move_left.svg"
+        },
+        {
+          "id": "picto-3",
+          "timeMs": 15000,
+          "durationMs": 2500,
+          "name": "move_punch",
+          "imageUrl": "/songs/gangnam-style/pictos/move_punch.svg"
+        },
+        {
+          "id": "picto-4",
+          "timeMs": 19000,
+          "durationMs": 2500,
+          "name": "move_right",
+          "imageUrl": "/songs/gangnam-style/pictos/move_right.svg"
+        },
+        {
+          "id": "picto-5",
+          "timeMs": 23000,
+          "durationMs": 2500,
+          "name": "move_spin",
+          "imageUrl": "/songs/gangnam-style/pictos/move_spin.svg"
+        },
+        {
+          "id": "picto-6",
+          "timeMs": 27000,
+          "durationMs": 2500,
+          "name": "move_up",
+          "imageUrl": "/songs/gangnam-style/pictos/move_up.svg"
+        },
+        {
+          "id": "picto-7",
+          "timeMs": 31000,
+          "durationMs": 2500,
+          "name": "move_wave",
+          "imageUrl": "/songs/gangnam-style/pictos/move_wave.svg"
+        }
+      ],
+      "goldMoves": [
+        {
+          "id": "gold-1",
+          "startMs": 41196,
+          "endMs": 43014,
+          "name": "Gold Move #1",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-2",
+          "startMs": 61194,
+          "endMs": 63012,
+          "name": "Gold Move #2",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-3",
+          "startMs": 137550,
+          "endMs": 139368,
+          "name": "Gold Move #3",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-4",
+          "startMs": 159366,
+          "endMs": 161184,
+          "name": "Gold Move #4",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        }
+      ],
+      "moveSpaceCurves": [],
+      "lyrics": []
+    },
+    {
+      "id": "hey-ya",
+      "folderName": "hey-ya",
+      "sourceMode": "video-direct",
+      "title": "Hey Ya!",
+      "artist": "Outkast",
+      "bpm": 159,
+      "durationMs": 243567,
+      "coachCount": 1,
+      "difficulty": "Médio",
+      "difficultyLevel": 2,
+      "year": 2011,
+      "accentColor": "#22FF66",
+      "secondaryColor": "#FF1E8A",
+      "coverUrl": "/songs/hey-ya/cover.jpg",
+      "videoUrl": "/songs/hey-ya/video.mp4",
+      "audioUrl": null,
+      "previewAudioUrl": null,
+      "poseTrackUrl": "/songs/hey-ya/pose_track.json",
+      "dtapeUrl": "/songs/hey-ya/dtape.json",
+      "hasPoseTrack": true,
+      "hasRealUbiArtTape": false,
+      "hasMsmData": false,
+      "pictograms": [
+        {
+          "id": "picto-0",
+          "timeMs": 3000,
+          "durationMs": 2500,
+          "name": "gold_burst",
+          "imageUrl": "/songs/hey-ya/pictos/gold_burst.svg"
+        },
+        {
+          "id": "picto-1",
+          "timeMs": 7000,
+          "durationMs": 2500,
+          "name": "move_down",
+          "imageUrl": "/songs/hey-ya/pictos/move_down.svg"
+        },
+        {
+          "id": "picto-2",
+          "timeMs": 11000,
+          "durationMs": 2500,
+          "name": "move_left",
+          "imageUrl": "/songs/hey-ya/pictos/move_left.svg"
+        },
+        {
+          "id": "picto-3",
+          "timeMs": 15000,
+          "durationMs": 2500,
+          "name": "move_punch",
+          "imageUrl": "/songs/hey-ya/pictos/move_punch.svg"
+        },
+        {
+          "id": "picto-4",
+          "timeMs": 19000,
+          "durationMs": 2500,
+          "name": "move_right",
+          "imageUrl": "/songs/hey-ya/pictos/move_right.svg"
+        },
+        {
+          "id": "picto-5",
+          "timeMs": 23000,
+          "durationMs": 2500,
+          "name": "move_spin",
+          "imageUrl": "/songs/hey-ya/pictos/move_spin.svg"
+        },
+        {
+          "id": "picto-6",
+          "timeMs": 27000,
+          "durationMs": 2500,
+          "name": "move_up",
+          "imageUrl": "/songs/hey-ya/pictos/move_up.svg"
+        },
+        {
+          "id": "picto-7",
+          "timeMs": 31000,
+          "durationMs": 2500,
+          "name": "move_wave",
+          "imageUrl": "/songs/hey-ya/pictos/move_wave.svg"
+        }
+      ],
+      "goldMoves": [
+        {
+          "id": "gold-1",
+          "startMs": 43452,
+          "endMs": 44961,
+          "name": "Gold Move #1",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-2",
+          "startMs": 88722,
+          "endMs": 90231,
+          "name": "Gold Move #2",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-3",
+          "startMs": 123429,
+          "endMs": 124938,
+          "name": "Gold Move #3",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-4",
+          "startMs": 192843,
+          "endMs": 194352,
+          "name": "Gold Move #4",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        }
+      ],
+      "moveSpaceCurves": [],
+      "lyrics": []
+    },
+    {
+      "id": "hips-dont-lie",
+      "folderName": "hips-dont-lie",
+      "sourceMode": "video-direct",
+      "title": "Hips Don't Lie",
+      "artist": "Shakira ft. Wyclef Jean",
+      "bpm": 100,
+      "durationMs": 258520,
+      "coachCount": 1,
+      "difficulty": "Médio",
+      "difficultyLevel": 2,
+      "year": 2017,
+      "accentColor": "#FF5E3A",
+      "secondaryColor": "#FFD426",
+      "coverUrl": "/songs/hips-dont-lie/cover.jpg",
+      "videoUrl": "/songs/hips-dont-lie/video.mp4",
+      "audioUrl": null,
+      "previewAudioUrl": null,
+      "poseTrackUrl": "/songs/hips-dont-lie/pose_track.json",
+      "dtapeUrl": "/songs/hips-dont-lie/dtape.json",
+      "hasPoseTrack": true,
+      "hasRealUbiArtTape": false,
+      "hasMsmData": false,
+      "pictograms": [
+        {
+          "id": "picto-0",
+          "timeMs": 3000,
+          "durationMs": 2500,
+          "name": "gold_burst",
+          "imageUrl": "/songs/hips-dont-lie/pictos/gold_burst.svg"
+        },
+        {
+          "id": "picto-1",
+          "timeMs": 7000,
+          "durationMs": 2500,
+          "name": "move_down",
+          "imageUrl": "/songs/hips-dont-lie/pictos/move_down.svg"
+        },
+        {
+          "id": "picto-2",
+          "timeMs": 11000,
+          "durationMs": 2500,
+          "name": "move_left",
+          "imageUrl": "/songs/hips-dont-lie/pictos/move_left.svg"
+        },
+        {
+          "id": "picto-3",
+          "timeMs": 15000,
+          "durationMs": 2500,
+          "name": "move_punch",
+          "imageUrl": "/songs/hips-dont-lie/pictos/move_punch.svg"
+        },
+        {
+          "id": "picto-4",
+          "timeMs": 19000,
+          "durationMs": 2500,
+          "name": "move_right",
+          "imageUrl": "/songs/hips-dont-lie/pictos/move_right.svg"
+        },
+        {
+          "id": "picto-5",
+          "timeMs": 23000,
+          "durationMs": 2500,
+          "name": "move_spin",
+          "imageUrl": "/songs/hips-dont-lie/pictos/move_spin.svg"
+        },
+        {
+          "id": "picto-6",
+          "timeMs": 27000,
+          "durationMs": 2500,
+          "name": "move_up",
+          "imageUrl": "/songs/hips-dont-lie/pictos/move_up.svg"
+        },
+        {
+          "id": "picto-7",
+          "timeMs": 31000,
+          "durationMs": 2500,
+          "name": "move_wave",
+          "imageUrl": "/songs/hips-dont-lie/pictos/move_wave.svg"
+        }
+      ],
+      "goldMoves": [
+        {
+          "id": "gold-1",
+          "startMs": 35400,
+          "endMs": 37200,
+          "name": "Gold Move #1",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-2",
+          "startMs": 58800,
+          "endMs": 60600,
+          "name": "Gold Move #2",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-3",
+          "startMs": 168600,
+          "endMs": 170400,
+          "name": "Gold Move #3",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-4",
+          "startMs": 199200,
+          "endMs": 201000,
+          "name": "Gold Move #4",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        }
+      ],
+      "moveSpaceCurves": [],
+      "lyrics": []
+    },
+    {
+      "id": "i-gotta-feeling",
+      "folderName": "i-gotta-feeling",
+      "sourceMode": "video-direct",
+      "title": "I Gotta Feeling",
+      "artist": "Black Eyed Peas",
+      "bpm": 128,
+      "durationMs": 234467,
+      "coachCount": 1,
+      "difficulty": "Médio",
+      "difficultyLevel": 2,
+      "year": 2016,
+      "accentColor": "#00C2FF",
+      "secondaryColor": "#FFD426",
+      "coverUrl": "/songs/i-gotta-feeling/cover.jpg",
+      "videoUrl": "/songs/i-gotta-feeling/video.mp4",
+      "audioUrl": null,
+      "previewAudioUrl": null,
+      "poseTrackUrl": "/songs/i-gotta-feeling/pose_track.json",
+      "dtapeUrl": "/songs/i-gotta-feeling/dtape.json",
+      "hasPoseTrack": true,
+      "hasRealUbiArtTape": false,
+      "hasMsmData": false,
+      "pictograms": [
+        {
+          "id": "picto-0",
+          "timeMs": 3000,
+          "durationMs": 2500,
+          "name": "gold_burst",
+          "imageUrl": "/songs/i-gotta-feeling/pictos/gold_burst.svg"
+        },
+        {
+          "id": "picto-1",
+          "timeMs": 7000,
+          "durationMs": 2500,
+          "name": "move_down",
+          "imageUrl": "/songs/i-gotta-feeling/pictos/move_down.svg"
+        },
+        {
+          "id": "picto-2",
+          "timeMs": 11000,
+          "durationMs": 2500,
+          "name": "move_left",
+          "imageUrl": "/songs/i-gotta-feeling/pictos/move_left.svg"
+        },
+        {
+          "id": "picto-3",
+          "timeMs": 15000,
+          "durationMs": 2500,
+          "name": "move_punch",
+          "imageUrl": "/songs/i-gotta-feeling/pictos/move_punch.svg"
+        },
+        {
+          "id": "picto-4",
+          "timeMs": 19000,
+          "durationMs": 2500,
+          "name": "move_right",
+          "imageUrl": "/songs/i-gotta-feeling/pictos/move_right.svg"
+        },
+        {
+          "id": "picto-5",
+          "timeMs": 23000,
+          "durationMs": 2500,
+          "name": "move_spin",
+          "imageUrl": "/songs/i-gotta-feeling/pictos/move_spin.svg"
+        },
+        {
+          "id": "picto-6",
+          "timeMs": 27000,
+          "durationMs": 2500,
+          "name": "move_up",
+          "imageUrl": "/songs/i-gotta-feeling/pictos/move_up.svg"
+        },
+        {
+          "id": "picto-7",
+          "timeMs": 31000,
+          "durationMs": 2500,
+          "name": "move_wave",
+          "imageUrl": "/songs/i-gotta-feeling/pictos/move_wave.svg"
+        }
+      ],
+      "goldMoves": [
+        {
+          "id": "gold-1",
+          "startMs": 33538,
+          "endMs": 34944,
+          "name": "Gold Move #1",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-2",
+          "startMs": 103838,
+          "endMs": 105244,
+          "name": "Gold Move #2",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-3",
+          "startMs": 185386,
+          "endMs": 186792,
+          "name": "Gold Move #3",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-4",
+          "startMs": 209288,
+          "endMs": 210694,
+          "name": "Gold Move #4",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        }
+      ],
+      "moveSpaceCurves": [],
+      "lyrics": []
+    },
+    {
+      "id": "lean-on",
+      "folderName": "lean-on",
+      "sourceMode": "video-direct",
+      "title": "Lean On",
+      "artist": "Major Lazer & DJ Snake",
+      "bpm": 98,
+      "durationMs": 157720,
+      "coachCount": 4,
+      "difficulty": "Médio",
+      "difficultyLevel": 2,
+      "year": 2017,
+      "accentColor": "#00C9A7",
+      "secondaryColor": "#FF9F1C",
+      "coverUrl": "/songs/lean-on/cover.jpg",
+      "videoUrl": "/songs/lean-on/video.mp4",
+      "audioUrl": null,
+      "previewAudioUrl": null,
+      "poseTrackUrl": "/songs/lean-on/pose_track.json",
+      "dtapeUrl": "/songs/lean-on/dtape.json",
+      "hasPoseTrack": true,
+      "hasRealUbiArtTape": false,
+      "hasMsmData": false,
+      "pictograms": [
+        {
+          "id": "picto-0",
+          "timeMs": 3000,
+          "durationMs": 2500,
+          "name": "gold_burst",
+          "imageUrl": "/songs/lean-on/pictos/gold_burst.svg"
+        },
+        {
+          "id": "picto-1",
+          "timeMs": 7000,
+          "durationMs": 2500,
+          "name": "move_down",
+          "imageUrl": "/songs/lean-on/pictos/move_down.svg"
+        },
+        {
+          "id": "picto-2",
+          "timeMs": 11000,
+          "durationMs": 2500,
+          "name": "move_left",
+          "imageUrl": "/songs/lean-on/pictos/move_left.svg"
+        },
+        {
+          "id": "picto-3",
+          "timeMs": 15000,
+          "durationMs": 2500,
+          "name": "move_punch",
+          "imageUrl": "/songs/lean-on/pictos/move_punch.svg"
+        },
+        {
+          "id": "picto-4",
+          "timeMs": 19000,
+          "durationMs": 2500,
+          "name": "move_right",
+          "imageUrl": "/songs/lean-on/pictos/move_right.svg"
+        },
+        {
+          "id": "picto-5",
+          "timeMs": 23000,
+          "durationMs": 2500,
+          "name": "move_spin",
+          "imageUrl": "/songs/lean-on/pictos/move_spin.svg"
+        },
+        {
+          "id": "picto-6",
+          "timeMs": 27000,
+          "durationMs": 2500,
+          "name": "move_up",
+          "imageUrl": "/songs/lean-on/pictos/move_up.svg"
+        },
+        {
+          "id": "picto-7",
+          "timeMs": 31000,
+          "durationMs": 2500,
+          "name": "move_wave",
+          "imageUrl": "/songs/lean-on/pictos/move_wave.svg"
+        }
+      ],
+      "goldMoves": [
+        {
+          "id": "gold-1",
+          "startMs": 39777,
+          "endMs": 41614,
+          "name": "Gold Move #1",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-2",
+          "startMs": 63658,
+          "endMs": 65495,
+          "name": "Gold Move #2",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-3",
+          "startMs": 94887,
+          "endMs": 96724,
+          "name": "Gold Move #3",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-4",
+          "startMs": 113257,
+          "endMs": 115094,
+          "name": "Gold Move #4",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        }
+      ],
+      "moveSpaceCurves": [],
+      "lyrics": []
+    },
+    {
+      "id": "levitating",
+      "folderName": "levitating",
+      "sourceMode": "video-direct",
+      "title": "Levitating",
+      "artist": "Dua Lipa",
+      "bpm": 103,
+      "durationMs": 218967,
+      "coachCount": 1,
+      "difficulty": "Médio",
+      "difficultyLevel": 2,
+      "year": 2022,
+      "accentColor": "#A855F7",
+      "secondaryColor": "#FF2E88",
+      "coverUrl": "/songs/levitating/cover.jpg",
+      "videoUrl": "/songs/levitating/video.mp4",
+      "audioUrl": null,
+      "previewAudioUrl": null,
+      "poseTrackUrl": "/songs/levitating/pose_track.json",
+      "dtapeUrl": "/songs/levitating/dtape.json",
+      "hasPoseTrack": true,
+      "hasRealUbiArtTape": false,
+      "hasMsmData": false,
+      "pictograms": [
+        {
+          "id": "picto-0",
+          "timeMs": 3000,
+          "durationMs": 2500,
+          "name": "gold_burst",
+          "imageUrl": "/songs/levitating/pictos/gold_burst.svg"
+        },
+        {
+          "id": "picto-1",
+          "timeMs": 7000,
+          "durationMs": 2500,
+          "name": "move_down",
+          "imageUrl": "/songs/levitating/pictos/move_down.svg"
+        },
+        {
+          "id": "picto-2",
+          "timeMs": 11000,
+          "durationMs": 2500,
+          "name": "move_left",
+          "imageUrl": "/songs/levitating/pictos/move_left.svg"
+        },
+        {
+          "id": "picto-3",
+          "timeMs": 15000,
+          "durationMs": 2500,
+          "name": "move_punch",
+          "imageUrl": "/songs/levitating/pictos/move_punch.svg"
+        },
+        {
+          "id": "picto-4",
+          "timeMs": 19000,
+          "durationMs": 2500,
+          "name": "move_right",
+          "imageUrl": "/songs/levitating/pictos/move_right.svg"
+        },
+        {
+          "id": "picto-5",
+          "timeMs": 23000,
+          "durationMs": 2500,
+          "name": "move_spin",
+          "imageUrl": "/songs/levitating/pictos/move_spin.svg"
+        },
+        {
+          "id": "picto-6",
+          "timeMs": 27000,
+          "durationMs": 2500,
+          "name": "move_up",
+          "imageUrl": "/songs/levitating/pictos/move_up.svg"
+        },
+        {
+          "id": "picto-7",
+          "timeMs": 31000,
+          "durationMs": 2500,
+          "name": "move_wave",
+          "imageUrl": "/songs/levitating/pictos/move_wave.svg"
+        }
+      ],
+      "goldMoves": [
+        {
+          "id": "gold-1",
+          "startMs": 16932,
+          "endMs": 18680,
+          "name": "Gold Move #1",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-2",
+          "startMs": 55388,
+          "endMs": 57136,
+          "name": "Gold Move #2",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-3",
+          "startMs": 81608,
+          "endMs": 83356,
+          "name": "Gold Move #3",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-4",
+          "startMs": 151528,
+          "endMs": 153276,
+          "name": "Gold Move #4",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        }
+      ],
+      "moveSpaceCurves": [],
+      "lyrics": []
+    },
+    {
+      "id": "party-rock-anthem",
+      "folderName": "party-rock-anthem",
+      "sourceMode": "video-direct",
+      "title": "Party Rock Anthem",
+      "artist": "LMFAO",
+      "bpm": 130,
+      "durationMs": 268650,
+      "coachCount": 1,
+      "difficulty": "Intenso",
+      "difficultyLevel": 3,
+      "year": 2012,
+      "accentColor": "#FF2E88",
+      "secondaryColor": "#A3FF12",
+      "coverUrl": "/songs/party-rock-anthem/cover.jpg",
+      "videoUrl": "/songs/party-rock-anthem/video.mp4",
+      "audioUrl": null,
+      "previewAudioUrl": null,
+      "poseTrackUrl": "/songs/party-rock-anthem/pose_track.json",
+      "dtapeUrl": "/songs/party-rock-anthem/dtape.json",
+      "hasPoseTrack": true,
+      "hasRealUbiArtTape": false,
+      "hasMsmData": false,
+      "pictograms": [
+        {
+          "id": "picto-0",
+          "timeMs": 3000,
+          "durationMs": 2500,
+          "name": "gold_burst",
+          "imageUrl": "/songs/party-rock-anthem/pictos/gold_burst.svg"
+        },
+        {
+          "id": "picto-1",
+          "timeMs": 7000,
+          "durationMs": 2500,
+          "name": "move_down",
+          "imageUrl": "/songs/party-rock-anthem/pictos/move_down.svg"
+        },
+        {
+          "id": "picto-2",
+          "timeMs": 11000,
+          "durationMs": 2500,
+          "name": "move_left",
+          "imageUrl": "/songs/party-rock-anthem/pictos/move_left.svg"
+        },
+        {
+          "id": "picto-3",
+          "timeMs": 15000,
+          "durationMs": 2500,
+          "name": "move_punch",
+          "imageUrl": "/songs/party-rock-anthem/pictos/move_punch.svg"
+        },
+        {
+          "id": "picto-4",
+          "timeMs": 19000,
+          "durationMs": 2500,
+          "name": "move_right",
+          "imageUrl": "/songs/party-rock-anthem/pictos/move_right.svg"
+        },
+        {
+          "id": "picto-5",
+          "timeMs": 23000,
+          "durationMs": 2500,
+          "name": "move_spin",
+          "imageUrl": "/songs/party-rock-anthem/pictos/move_spin.svg"
+        },
+        {
+          "id": "picto-6",
+          "timeMs": 27000,
+          "durationMs": 2500,
+          "name": "move_up",
+          "imageUrl": "/songs/party-rock-anthem/pictos/move_up.svg"
+        },
+        {
+          "id": "picto-7",
+          "timeMs": 31000,
+          "durationMs": 2500,
+          "name": "move_wave",
+          "imageUrl": "/songs/party-rock-anthem/pictos/move_wave.svg"
+        }
+      ],
+      "goldMoves": [
+        {
+          "id": "gold-1",
+          "startMs": 34428,
+          "endMs": 36274,
+          "name": "Gold Move #1",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-2",
+          "startMs": 135958,
+          "endMs": 137804,
+          "name": "Gold Move #2",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-3",
+          "startMs": 165494,
+          "endMs": 167340,
+          "name": "Gold Move #3",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-4",
+          "startMs": 226412,
+          "endMs": 228258,
+          "name": "Gold Move #4",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        }
+      ],
+      "moveSpaceCurves": [],
+      "lyrics": []
+    },
+    {
+      "id": "pra-sempre-marco",
+      "folderName": "pra-sempre-marco",
+      "sourceMode": "video-direct",
+      "title": "Pra Sempre Marco",
+      "artist": "Goat Singer",
+      "bpm": 130,
+      "durationMs": 245133,
+      "coachCount": 1,
+      "difficulty": "Intenso",
+      "difficultyLevel": 3,
+      "year": 2026,
+      "secret": true,
+      "secretCode": "bostologia",
+      "edition": "SECRET EDITION",
+      "accentColor": "#FFD426",
+      "secondaryColor": "#A855F7",
+      "coverUrl": "/songs/pra-sempre-marco/cover.jpg",
+      "videoUrl": "/songs/pra-sempre-marco/video.mp4",
+      "audioUrl": "/songs/pra-sempre-marco/audio.mp3",
+      "previewAudioUrl": "/songs/pra-sempre-marco/preview.mp3",
+      "poseTrackUrl": "/songs/pra-sempre-marco/pose_track.json",
+      "dtapeUrl": "/songs/pra-sempre-marco/dtape.json",
+      "hasPoseTrack": true,
+      "hasRealUbiArtTape": false,
+      "hasMsmData": false,
+      "pictograms": [
+        {
+          "id": "picto-0",
+          "timeMs": 3000,
+          "durationMs": 2500,
+          "name": "gold_burst",
+          "imageUrl": "/songs/pra-sempre-marco/pictos/gold_burst.svg"
+        },
+        {
+          "id": "picto-1",
+          "timeMs": 7000,
+          "durationMs": 2500,
+          "name": "move_down",
+          "imageUrl": "/songs/pra-sempre-marco/pictos/move_down.svg"
+        },
+        {
+          "id": "picto-2",
+          "timeMs": 11000,
+          "durationMs": 2500,
+          "name": "move_left",
+          "imageUrl": "/songs/pra-sempre-marco/pictos/move_left.svg"
+        },
+        {
+          "id": "picto-3",
+          "timeMs": 15000,
+          "durationMs": 2500,
+          "name": "move_right",
+          "imageUrl": "/songs/pra-sempre-marco/pictos/move_right.svg"
+        },
+        {
+          "id": "picto-4",
+          "timeMs": 19000,
+          "durationMs": 2500,
+          "name": "move_up",
+          "imageUrl": "/songs/pra-sempre-marco/pictos/move_up.svg"
+        }
+      ],
+      "goldMoves": [
+        {
+          "id": "gold-1",
+          "startMs": 53988,
+          "endMs": 55834,
+          "name": "Gold Move #1",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-2",
+          "startMs": 85370,
+          "endMs": 87216,
+          "name": "Gold Move #2",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-3",
+          "startMs": 185054,
+          "endMs": 186900,
+          "name": "Gold Move #3",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-4",
+          "startMs": 216436,
+          "endMs": 218282,
+          "name": "Gold Move #4",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        }
+      ],
+      "moveSpaceCurves": [],
+      "lyrics": []
+    },
+    {
+      "id": "rasputin",
+      "folderName": "rasputin",
+      "sourceMode": "video-direct",
+      "title": "Rasputin",
+      "artist": "Boney M.",
+      "bpm": 128,
+      "durationMs": 296100,
+      "coachCount": 1,
+      "difficulty": "Intenso",
+      "difficultyLevel": 3,
+      "year": 2010,
+      "accentColor": "#FF1E6E",
+      "secondaryColor": "#FFD000",
+      "coverUrl": "/songs/rasputin/cover.jpg",
+      "videoUrl": "/songs/rasputin/video.mp4",
+      "audioUrl": null,
+      "previewAudioUrl": null,
+      "poseTrackUrl": "/songs/rasputin/pose_track.json",
+      "dtapeUrl": "/songs/rasputin/dtape.json",
+      "hasPoseTrack": true,
+      "hasRealUbiArtTape": false,
+      "hasMsmData": false,
+      "pictograms": [
+        {
+          "id": "picto-0",
+          "timeMs": 3000,
+          "durationMs": 2500,
+          "name": "gold_burst",
+          "imageUrl": "/songs/rasputin/pictos/gold_burst.svg"
+        },
+        {
+          "id": "picto-1",
+          "timeMs": 7000,
+          "durationMs": 2500,
+          "name": "move_down",
+          "imageUrl": "/songs/rasputin/pictos/move_down.svg"
+        },
+        {
+          "id": "picto-2",
+          "timeMs": 11000,
+          "durationMs": 2500,
+          "name": "move_left",
+          "imageUrl": "/songs/rasputin/pictos/move_left.svg"
+        },
+        {
+          "id": "picto-3",
+          "timeMs": 15000,
+          "durationMs": 2500,
+          "name": "move_punch",
+          "imageUrl": "/songs/rasputin/pictos/move_punch.svg"
+        },
+        {
+          "id": "picto-4",
+          "timeMs": 19000,
+          "durationMs": 2500,
+          "name": "move_right",
+          "imageUrl": "/songs/rasputin/pictos/move_right.svg"
+        },
+        {
+          "id": "picto-5",
+          "timeMs": 23000,
+          "durationMs": 2500,
+          "name": "move_spin",
+          "imageUrl": "/songs/rasputin/pictos/move_spin.svg"
+        },
+        {
+          "id": "picto-6",
+          "timeMs": 27000,
+          "durationMs": 2500,
+          "name": "move_up",
+          "imageUrl": "/songs/rasputin/pictos/move_up.svg"
+        },
+        {
+          "id": "picto-7",
+          "timeMs": 31000,
+          "durationMs": 2500,
+          "name": "move_wave",
+          "imageUrl": "/songs/rasputin/pictos/move_wave.svg"
+        }
+      ],
+      "goldMoves": [
+        {
+          "id": "gold-1",
+          "startMs": 98214,
+          "endMs": 99620,
+          "name": "Gold Move #1",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-2",
+          "startMs": 117898,
+          "endMs": 119304,
+          "name": "Gold Move #2",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-3",
+          "startMs": 137582,
+          "endMs": 138988,
+          "name": "Gold Move #3",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-4",
+          "startMs": 178356,
+          "endMs": 179762,
+          "name": "Gold Move #4",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        }
+      ],
+      "moveSpaceCurves": [],
+      "lyrics": []
+    },
+    {
+      "id": "starships",
+      "folderName": "starships",
+      "sourceMode": "video-direct",
+      "title": "Starships",
+      "artist": "Nicki Minaj",
+      "bpm": 125,
+      "durationMs": 149133,
+      "coachCount": 1,
+      "difficulty": "Médio",
+      "difficultyLevel": 2,
+      "year": 2014,
+      "accentColor": "#EC4899",
+      "secondaryColor": "#22FF66",
+      "coverUrl": "/songs/starships/cover.jpg",
+      "videoUrl": "/songs/starships/video.mp4",
+      "audioUrl": null,
+      "previewAudioUrl": null,
+      "poseTrackUrl": "/songs/starships/pose_track.json",
+      "dtapeUrl": "/songs/starships/dtape.json",
+      "hasPoseTrack": true,
+      "hasRealUbiArtTape": false,
+      "hasMsmData": false,
+      "pictograms": [
+        {
+          "id": "picto-0",
+          "timeMs": 3000,
+          "durationMs": 2500,
+          "name": "gold_burst",
+          "imageUrl": "/songs/starships/pictos/gold_burst.svg"
+        },
+        {
+          "id": "picto-1",
+          "timeMs": 7000,
+          "durationMs": 2500,
+          "name": "move_down",
+          "imageUrl": "/songs/starships/pictos/move_down.svg"
+        },
+        {
+          "id": "picto-2",
+          "timeMs": 11000,
+          "durationMs": 2500,
+          "name": "move_left",
+          "imageUrl": "/songs/starships/pictos/move_left.svg"
+        },
+        {
+          "id": "picto-3",
+          "timeMs": 15000,
+          "durationMs": 2500,
+          "name": "move_punch",
+          "imageUrl": "/songs/starships/pictos/move_punch.svg"
+        },
+        {
+          "id": "picto-4",
+          "timeMs": 19000,
+          "durationMs": 2500,
+          "name": "move_right",
+          "imageUrl": "/songs/starships/pictos/move_right.svg"
+        },
+        {
+          "id": "picto-5",
+          "timeMs": 23000,
+          "durationMs": 2500,
+          "name": "move_spin",
+          "imageUrl": "/songs/starships/pictos/move_spin.svg"
+        },
+        {
+          "id": "picto-6",
+          "timeMs": 27000,
+          "durationMs": 2500,
+          "name": "move_up",
+          "imageUrl": "/songs/starships/pictos/move_up.svg"
+        },
+        {
+          "id": "picto-7",
+          "timeMs": 31000,
+          "durationMs": 2500,
+          "name": "move_wave",
+          "imageUrl": "/songs/starships/pictos/move_wave.svg"
+        }
+      ],
+      "goldMoves": [
+        {
+          "id": "gold-1",
+          "startMs": 28560,
+          "endMs": 30000,
+          "name": "Gold Move #1",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-2",
+          "startMs": 58800,
+          "endMs": 60240,
+          "name": "Gold Move #2",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-3",
+          "startMs": 78960,
+          "endMs": 80400,
+          "name": "Gold Move #3",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-4",
+          "startMs": 110640,
+          "endMs": 112080,
+          "name": "Gold Move #4",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        }
+      ],
+      "moveSpaceCurves": [],
+      "lyrics": []
+    },
+    {
+      "id": "swish-swish",
+      "folderName": "swish-swish",
+      "sourceMode": "video-direct",
+      "title": "Swish Swish",
+      "artist": "Katy Perry ft. Nicki Minaj",
+      "bpm": 120,
+      "durationMs": 220821,
+      "coachCount": 4,
+      "difficulty": "Médio",
+      "difficultyLevel": 2,
+      "year": 2018,
+      "accentColor": "#FF9500",
+      "secondaryColor": "#9D4EDD",
+      "coverUrl": "/songs/swish-swish/cover.jpg",
+      "videoUrl": "/songs/swish-swish/video.mp4",
+      "audioUrl": null,
+      "previewAudioUrl": null,
+      "poseTrackUrl": "/songs/swish-swish/pose_track.json",
+      "dtapeUrl": "/songs/swish-swish/dtape.json",
+      "hasPoseTrack": true,
+      "hasRealUbiArtTape": false,
+      "hasMsmData": false,
+      "pictograms": [
+        {
+          "id": "picto-0",
+          "timeMs": 3000,
+          "durationMs": 2500,
+          "name": "gold_burst",
+          "imageUrl": "/songs/swish-swish/pictos/gold_burst.svg"
+        },
+        {
+          "id": "picto-1",
+          "timeMs": 7000,
+          "durationMs": 2500,
+          "name": "move_down",
+          "imageUrl": "/songs/swish-swish/pictos/move_down.svg"
+        },
+        {
+          "id": "picto-2",
+          "timeMs": 11000,
+          "durationMs": 2500,
+          "name": "move_left",
+          "imageUrl": "/songs/swish-swish/pictos/move_left.svg"
+        },
+        {
+          "id": "picto-3",
+          "timeMs": 15000,
+          "durationMs": 2500,
+          "name": "move_punch",
+          "imageUrl": "/songs/swish-swish/pictos/move_punch.svg"
+        },
+        {
+          "id": "picto-4",
+          "timeMs": 19000,
+          "durationMs": 2500,
+          "name": "move_right",
+          "imageUrl": "/songs/swish-swish/pictos/move_right.svg"
+        },
+        {
+          "id": "picto-5",
+          "timeMs": 23000,
+          "durationMs": 2500,
+          "name": "move_spin",
+          "imageUrl": "/songs/swish-swish/pictos/move_spin.svg"
+        },
+        {
+          "id": "picto-6",
+          "timeMs": 27000,
+          "durationMs": 2500,
+          "name": "move_up",
+          "imageUrl": "/songs/swish-swish/pictos/move_up.svg"
+        },
+        {
+          "id": "picto-7",
+          "timeMs": 31000,
+          "durationMs": 2500,
+          "name": "move_wave",
+          "imageUrl": "/songs/swish-swish/pictos/move_wave.svg"
+        }
+      ],
+      "goldMoves": [
+        {
+          "id": "gold-1",
+          "startMs": 14006,
+          "endMs": 15506,
+          "name": "Gold Move #1",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-2",
+          "startMs": 140006,
+          "endMs": 141506,
+          "name": "Gold Move #2",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-3",
+          "startMs": 165506,
+          "endMs": 167006,
+          "name": "Gold Move #3",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-4",
+          "startMs": 183506,
+          "endMs": 185006,
+          "name": "Gold Move #4",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        }
+      ],
+      "moveSpaceCurves": [],
+      "lyrics": []
+    },
+    {
+      "id": "taki-taki",
+      "folderName": "taki-taki",
+      "sourceMode": "video-direct",
+      "title": "Taki Taki",
+      "artist": "DJ Snake ft. Selena Gomez, Ozuna, Cardi B",
+      "bpm": 96,
+      "durationMs": 283733,
+      "coachCount": 4,
+      "difficulty": "Médio",
+      "difficultyLevel": 2,
+      "year": 2020,
+      "accentColor": "#F97316",
+      "secondaryColor": "#C800FF",
+      "coverUrl": "/songs/taki-taki/cover.jpg",
+      "videoUrl": "/songs/taki-taki/video.mp4",
+      "audioUrl": null,
+      "previewAudioUrl": null,
+      "poseTrackUrl": "/songs/taki-taki/pose_track.json",
+      "dtapeUrl": "/songs/taki-taki/dtape.json",
+      "hasPoseTrack": true,
+      "hasRealUbiArtTape": false,
+      "hasMsmData": false,
+      "pictograms": [
+        {
+          "id": "picto-0",
+          "timeMs": 3000,
+          "durationMs": 2500,
+          "name": "gold_burst",
+          "imageUrl": "/songs/taki-taki/pictos/gold_burst.svg"
+        },
+        {
+          "id": "picto-1",
+          "timeMs": 7000,
+          "durationMs": 2500,
+          "name": "move_down",
+          "imageUrl": "/songs/taki-taki/pictos/move_down.svg"
+        },
+        {
+          "id": "picto-2",
+          "timeMs": 11000,
+          "durationMs": 2500,
+          "name": "move_left",
+          "imageUrl": "/songs/taki-taki/pictos/move_left.svg"
+        },
+        {
+          "id": "picto-3",
+          "timeMs": 15000,
+          "durationMs": 2500,
+          "name": "move_punch",
+          "imageUrl": "/songs/taki-taki/pictos/move_punch.svg"
+        },
+        {
+          "id": "picto-4",
+          "timeMs": 19000,
+          "durationMs": 2500,
+          "name": "move_right",
+          "imageUrl": "/songs/taki-taki/pictos/move_right.svg"
+        },
+        {
+          "id": "picto-5",
+          "timeMs": 23000,
+          "durationMs": 2500,
+          "name": "move_spin",
+          "imageUrl": "/songs/taki-taki/pictos/move_spin.svg"
+        },
+        {
+          "id": "picto-6",
+          "timeMs": 27000,
+          "durationMs": 2500,
+          "name": "move_up",
+          "imageUrl": "/songs/taki-taki/pictos/move_up.svg"
+        },
+        {
+          "id": "picto-7",
+          "timeMs": 31000,
+          "durationMs": 2500,
+          "name": "move_wave",
+          "imageUrl": "/songs/taki-taki/pictos/move_wave.svg"
+        }
+      ],
+      "goldMoves": [
+        {
+          "id": "gold-1",
+          "startMs": 53700,
+          "endMs": 55575,
+          "name": "Gold Move #1",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-2",
+          "startMs": 74325,
+          "endMs": 76200,
+          "name": "Gold Move #2",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-3",
+          "startMs": 188700,
+          "endMs": 190575,
+          "name": "Gold Move #3",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-4",
+          "startMs": 246825,
+          "endMs": 248700,
+          "name": "Gold Move #4",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        }
+      ],
+      "moveSpaceCurves": [],
+      "lyrics": []
+    },
+    {
+      "id": "timber",
+      "folderName": "timber",
+      "sourceMode": "video-direct",
+      "title": "Timber",
+      "artist": "Pitbull ft. Ke$ha",
+      "bpm": 130,
+      "durationMs": 222456,
+      "coachCount": 2,
+      "difficulty": "Médio",
+      "difficultyLevel": 2,
+      "year": 2014,
+      "accentColor": "#FF7A00",
+      "secondaryColor": "#00D4FF",
+      "coverUrl": "/songs/timber/cover.jpg",
+      "videoUrl": "/songs/timber/video.mp4",
+      "audioUrl": null,
+      "previewAudioUrl": null,
+      "poseTrackUrl": "/songs/timber/pose_track.json",
+      "dtapeUrl": "/songs/timber/dtape.json",
+      "hasPoseTrack": true,
+      "hasRealUbiArtTape": false,
+      "hasMsmData": false,
+      "pictograms": [
+        {
+          "id": "picto-0",
+          "timeMs": 3000,
+          "durationMs": 2500,
+          "name": "gold_burst",
+          "imageUrl": "/songs/timber/pictos/gold_burst.svg"
+        },
+        {
+          "id": "picto-1",
+          "timeMs": 7000,
+          "durationMs": 2500,
+          "name": "move_down",
+          "imageUrl": "/songs/timber/pictos/move_down.svg"
+        },
+        {
+          "id": "picto-2",
+          "timeMs": 11000,
+          "durationMs": 2500,
+          "name": "move_left",
+          "imageUrl": "/songs/timber/pictos/move_left.svg"
+        },
+        {
+          "id": "picto-3",
+          "timeMs": 15000,
+          "durationMs": 2500,
+          "name": "move_punch",
+          "imageUrl": "/songs/timber/pictos/move_punch.svg"
+        },
+        {
+          "id": "picto-4",
+          "timeMs": 19000,
+          "durationMs": 2500,
+          "name": "move_right",
+          "imageUrl": "/songs/timber/pictos/move_right.svg"
+        },
+        {
+          "id": "picto-5",
+          "timeMs": 23000,
+          "durationMs": 2500,
+          "name": "move_spin",
+          "imageUrl": "/songs/timber/pictos/move_spin.svg"
+        },
+        {
+          "id": "picto-6",
+          "timeMs": 27000,
+          "durationMs": 2500,
+          "name": "move_up",
+          "imageUrl": "/songs/timber/pictos/move_up.svg"
+        },
+        {
+          "id": "picto-7",
+          "timeMs": 31000,
+          "durationMs": 2500,
+          "name": "move_wave",
+          "imageUrl": "/songs/timber/pictos/move_wave.svg"
+        }
+      ],
+      "goldMoves": [
+        {
+          "id": "gold-1",
+          "startMs": 67656,
+          "endMs": 69502,
+          "name": "Gold Move #1",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-2",
+          "startMs": 113806,
+          "endMs": 115652,
+          "name": "Gold Move #2",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-3",
+          "startMs": 135958,
+          "endMs": 137804,
+          "name": "Gold Move #3",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-4",
+          "startMs": 187646,
+          "endMs": 189492,
+          "name": "Gold Move #4",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        }
+      ],
+      "moveSpaceCurves": [],
+      "lyrics": []
+    },
+    {
+      "id": "toxic",
+      "folderName": "toxic",
+      "sourceMode": "video-direct",
+      "title": "Toxic",
+      "artist": "Britney Spears",
+      "bpm": 143,
+      "durationMs": 243083,
+      "coachCount": 1,
+      "difficulty": "Intenso",
+      "difficultyLevel": 3,
+      "year": 2023,
+      "accentColor": "#A855F7",
+      "secondaryColor": "#00E5FF",
+      "coverUrl": "/songs/toxic/cover.jpg",
+      "videoUrl": "/songs/toxic/video.mp4",
+      "audioUrl": null,
+      "previewAudioUrl": null,
+      "poseTrackUrl": "/songs/toxic/pose_track.json",
+      "dtapeUrl": "/songs/toxic/dtape.json",
+      "hasPoseTrack": true,
+      "hasRealUbiArtTape": false,
+      "hasMsmData": false,
+      "pictograms": [
+        {
+          "id": "picto-0",
+          "timeMs": 3000,
+          "durationMs": 2500,
+          "name": "gold_burst",
+          "imageUrl": "/songs/toxic/pictos/gold_burst.svg"
+        },
+        {
+          "id": "picto-1",
+          "timeMs": 7000,
+          "durationMs": 2500,
+          "name": "move_down",
+          "imageUrl": "/songs/toxic/pictos/move_down.svg"
+        },
+        {
+          "id": "picto-2",
+          "timeMs": 11000,
+          "durationMs": 2500,
+          "name": "move_left",
+          "imageUrl": "/songs/toxic/pictos/move_left.svg"
+        },
+        {
+          "id": "picto-3",
+          "timeMs": 15000,
+          "durationMs": 2500,
+          "name": "move_punch",
+          "imageUrl": "/songs/toxic/pictos/move_punch.svg"
+        },
+        {
+          "id": "picto-4",
+          "timeMs": 19000,
+          "durationMs": 2500,
+          "name": "move_right",
+          "imageUrl": "/songs/toxic/pictos/move_right.svg"
+        },
+        {
+          "id": "picto-5",
+          "timeMs": 23000,
+          "durationMs": 2500,
+          "name": "move_spin",
+          "imageUrl": "/songs/toxic/pictos/move_spin.svg"
+        },
+        {
+          "id": "picto-6",
+          "timeMs": 27000,
+          "durationMs": 2500,
+          "name": "move_up",
+          "imageUrl": "/songs/toxic/pictos/move_up.svg"
+        },
+        {
+          "id": "picto-7",
+          "timeMs": 31000,
+          "durationMs": 2500,
+          "name": "move_wave",
+          "imageUrl": "/songs/toxic/pictos/move_wave.svg"
+        }
+      ],
+      "goldMoves": [
+        {
+          "id": "gold-1",
+          "startMs": 69998,
+          "endMs": 71676,
+          "name": "Gold Move #1",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-2",
+          "startMs": 127050,
+          "endMs": 128728,
+          "name": "Gold Move #2",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-3",
+          "startMs": 174034,
+          "endMs": 175712,
+          "name": "Gold Move #3",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-4",
+          "startMs": 224374,
+          "endMs": 226052,
+          "name": "Gold Move #4",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        }
+      ],
+      "moveSpaceCurves": [],
+      "lyrics": []
+    },
+    {
+      "id": "uptown-funk",
+      "folderName": "uptown-funk",
+      "sourceMode": "video-direct",
+      "title": "Uptown Funk",
+      "artist": "Mark Ronson ft. Bruno Mars",
+      "bpm": 115,
+      "durationMs": 271738,
+      "coachCount": 4,
+      "difficulty": "Médio",
+      "difficultyLevel": 2,
+      "year": 2016,
+      "accentColor": "#FF9500",
+      "secondaryColor": "#FF1E8A",
+      "coverUrl": "/songs/uptown-funk/cover.jpg",
+      "videoUrl": "/songs/uptown-funk/video.mp4",
+      "audioUrl": null,
+      "previewAudioUrl": null,
+      "poseTrackUrl": "/songs/uptown-funk/pose_track.json",
+      "dtapeUrl": "/songs/uptown-funk/dtape.json",
+      "hasPoseTrack": true,
+      "hasRealUbiArtTape": false,
+      "hasMsmData": false,
+      "pictograms": [
+        {
+          "id": "picto-0",
+          "timeMs": 3000,
+          "durationMs": 2500,
+          "name": "gold_burst",
+          "imageUrl": "/songs/uptown-funk/pictos/gold_burst.svg"
+        },
+        {
+          "id": "picto-1",
+          "timeMs": 7000,
+          "durationMs": 2500,
+          "name": "move_down",
+          "imageUrl": "/songs/uptown-funk/pictos/move_down.svg"
+        },
+        {
+          "id": "picto-2",
+          "timeMs": 11000,
+          "durationMs": 2500,
+          "name": "move_left",
+          "imageUrl": "/songs/uptown-funk/pictos/move_left.svg"
+        },
+        {
+          "id": "picto-3",
+          "timeMs": 15000,
+          "durationMs": 2500,
+          "name": "move_punch",
+          "imageUrl": "/songs/uptown-funk/pictos/move_punch.svg"
+        },
+        {
+          "id": "picto-4",
+          "timeMs": 19000,
+          "durationMs": 2500,
+          "name": "move_right",
+          "imageUrl": "/songs/uptown-funk/pictos/move_right.svg"
+        },
+        {
+          "id": "picto-5",
+          "timeMs": 23000,
+          "durationMs": 2500,
+          "name": "move_spin",
+          "imageUrl": "/songs/uptown-funk/pictos/move_spin.svg"
+        },
+        {
+          "id": "picto-6",
+          "timeMs": 27000,
+          "durationMs": 2500,
+          "name": "move_up",
+          "imageUrl": "/songs/uptown-funk/pictos/move_up.svg"
+        },
+        {
+          "id": "picto-7",
+          "timeMs": 31000,
+          "durationMs": 2500,
+          "name": "move_wave",
+          "imageUrl": "/songs/uptown-funk/pictos/move_wave.svg"
+        }
+      ],
+      "goldMoves": [
+        {
+          "id": "gold-1",
+          "startMs": 137355,
+          "endMs": 138920,
+          "name": "Gold Move #1",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-2",
+          "startMs": 170220,
+          "endMs": 171785,
+          "name": "Gold Move #2",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-3",
+          "startMs": 210910,
+          "endMs": 212475,
+          "name": "Gold Move #3",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-4",
+          "startMs": 250035,
+          "endMs": 251600,
+          "name": "Gold Move #4",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        }
+      ],
+      "moveSpaceCurves": [],
+      "lyrics": []
+    },
+    {
+      "id": "waka-waka",
+      "folderName": "waka-waka",
+      "sourceMode": "video-direct",
+      "title": "Waka Waka (This Time for Africa)",
+      "artist": "Shakira",
+      "bpm": 127,
+      "durationMs": 216616,
+      "coachCount": 3,
+      "difficulty": "Médio",
+      "difficultyLevel": 2,
+      "year": 2018,
+      "accentColor": "#22C55E",
+      "secondaryColor": "#FFD000",
+      "coverUrl": "/songs/waka-waka/cover.jpg",
+      "videoUrl": "/songs/waka-waka/video.mp4",
+      "audioUrl": null,
+      "previewAudioUrl": null,
+      "poseTrackUrl": "/songs/waka-waka/pose_track.json",
+      "dtapeUrl": "/songs/waka-waka/dtape.json",
+      "hasPoseTrack": true,
+      "hasRealUbiArtTape": false,
+      "hasMsmData": false,
+      "pictograms": [
+        {
+          "id": "picto-0",
+          "timeMs": 3000,
+          "durationMs": 2500,
+          "name": "gold_burst",
+          "imageUrl": "/songs/waka-waka/pictos/gold_burst.svg"
+        },
+        {
+          "id": "picto-1",
+          "timeMs": 7000,
+          "durationMs": 2500,
+          "name": "move_down",
+          "imageUrl": "/songs/waka-waka/pictos/move_down.svg"
+        },
+        {
+          "id": "picto-2",
+          "timeMs": 11000,
+          "durationMs": 2500,
+          "name": "move_left",
+          "imageUrl": "/songs/waka-waka/pictos/move_left.svg"
+        },
+        {
+          "id": "picto-3",
+          "timeMs": 15000,
+          "durationMs": 2500,
+          "name": "move_punch",
+          "imageUrl": "/songs/waka-waka/pictos/move_punch.svg"
+        },
+        {
+          "id": "picto-4",
+          "timeMs": 19000,
+          "durationMs": 2500,
+          "name": "move_right",
+          "imageUrl": "/songs/waka-waka/pictos/move_right.svg"
+        },
+        {
+          "id": "picto-5",
+          "timeMs": 23000,
+          "durationMs": 2500,
+          "name": "move_spin",
+          "imageUrl": "/songs/waka-waka/pictos/move_spin.svg"
+        },
+        {
+          "id": "picto-6",
+          "timeMs": 27000,
+          "durationMs": 2500,
+          "name": "move_up",
+          "imageUrl": "/songs/waka-waka/pictos/move_up.svg"
+        },
+        {
+          "id": "picto-7",
+          "timeMs": 31000,
+          "durationMs": 2500,
+          "name": "move_wave",
+          "imageUrl": "/songs/waka-waka/pictos/move_wave.svg"
+        }
+      ],
+      "goldMoves": [
+        {
+          "id": "gold-1",
+          "startMs": 77718,
+          "endMs": 79135,
+          "name": "Gold Move #1",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-2",
+          "startMs": 135815,
+          "endMs": 137232,
+          "name": "Gold Move #2",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-3",
+          "startMs": 175491,
+          "endMs": 176908,
+          "name": "Gold Move #3",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-4",
+          "startMs": 206665,
+          "endMs": 208082,
+          "name": "Gold Move #4",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        }
+      ],
+      "moveSpaceCurves": [],
+      "lyrics": []
+    },
+    {
+      "id": "watch-me",
+      "folderName": "watch-me",
+      "sourceMode": "video-direct",
+      "title": "Watch Me (Whip / Nae Nae)",
+      "artist": "Silentó",
+      "bpm": 140,
+      "durationMs": 174667,
+      "coachCount": 4,
+      "difficulty": "Médio",
+      "difficultyLevel": 2,
+      "year": 2017,
+      "accentColor": "#00E5FF",
+      "secondaryColor": "#A3FF12",
+      "coverUrl": "/songs/watch-me/cover.jpg",
+      "videoUrl": "/songs/watch-me/video.mp4",
+      "audioUrl": null,
+      "previewAudioUrl": null,
+      "poseTrackUrl": "/songs/watch-me/pose_track.json",
+      "dtapeUrl": "/songs/watch-me/dtape.json",
+      "hasPoseTrack": true,
+      "hasRealUbiArtTape": false,
+      "hasMsmData": false,
+      "pictograms": [
+        {
+          "id": "picto-0",
+          "timeMs": 3000,
+          "durationMs": 2500,
+          "name": "gold_burst",
+          "imageUrl": "/songs/watch-me/pictos/gold_burst.svg"
+        },
+        {
+          "id": "picto-1",
+          "timeMs": 7000,
+          "durationMs": 2500,
+          "name": "move_down",
+          "imageUrl": "/songs/watch-me/pictos/move_down.svg"
+        },
+        {
+          "id": "picto-2",
+          "timeMs": 11000,
+          "durationMs": 2500,
+          "name": "move_left",
+          "imageUrl": "/songs/watch-me/pictos/move_left.svg"
+        },
+        {
+          "id": "picto-3",
+          "timeMs": 15000,
+          "durationMs": 2500,
+          "name": "move_punch",
+          "imageUrl": "/songs/watch-me/pictos/move_punch.svg"
+        },
+        {
+          "id": "picto-4",
+          "timeMs": 19000,
+          "durationMs": 2500,
+          "name": "move_right",
+          "imageUrl": "/songs/watch-me/pictos/move_right.svg"
+        },
+        {
+          "id": "picto-5",
+          "timeMs": 23000,
+          "durationMs": 2500,
+          "name": "move_spin",
+          "imageUrl": "/songs/watch-me/pictos/move_spin.svg"
+        },
+        {
+          "id": "picto-6",
+          "timeMs": 27000,
+          "durationMs": 2500,
+          "name": "move_up",
+          "imageUrl": "/songs/watch-me/pictos/move_up.svg"
+        },
+        {
+          "id": "picto-7",
+          "timeMs": 31000,
+          "durationMs": 2500,
+          "name": "move_wave",
+          "imageUrl": "/songs/watch-me/pictos/move_wave.svg"
+        }
+      ],
+      "goldMoves": [
+        {
+          "id": "gold-1",
+          "startMs": 40622,
+          "endMs": 42336,
+          "name": "Gold Move #1",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-2",
+          "startMs": 76616,
+          "endMs": 78330,
+          "name": "Gold Move #2",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-3",
+          "startMs": 114324,
+          "endMs": 116038,
+          "name": "Gold Move #3",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-4",
+          "startMs": 150318,
+          "endMs": 152032,
+          "name": "Gold Move #4",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        }
+      ],
+      "moveSpaceCurves": [],
+      "lyrics": []
+    },
+    {
+      "id": "ymca",
+      "folderName": "ymca",
+      "sourceMode": "video-direct",
+      "title": "Y.M.C.A.",
+      "artist": "Village People",
+      "bpm": 127,
+      "durationMs": 253933,
+      "coachCount": 4,
+      "difficulty": "Fácil",
+      "difficultyLevel": 1,
+      "year": 2014,
+      "accentColor": "#FFD426",
+      "secondaryColor": "#FF2E88",
+      "coverUrl": "/songs/ymca/cover.jpg",
+      "videoUrl": "/songs/ymca/video.mp4",
+      "audioUrl": null,
+      "previewAudioUrl": null,
+      "poseTrackUrl": "/songs/ymca/pose_track.json",
+      "dtapeUrl": "/songs/ymca/dtape.json",
+      "hasPoseTrack": true,
+      "hasRealUbiArtTape": false,
+      "hasMsmData": false,
+      "pictograms": [
+        {
+          "id": "picto-0",
+          "timeMs": 3000,
+          "durationMs": 2500,
+          "name": "gold_burst",
+          "imageUrl": "/songs/ymca/pictos/gold_burst.svg"
+        },
+        {
+          "id": "picto-1",
+          "timeMs": 7000,
+          "durationMs": 2500,
+          "name": "move_down",
+          "imageUrl": "/songs/ymca/pictos/move_down.svg"
+        },
+        {
+          "id": "picto-2",
+          "timeMs": 11000,
+          "durationMs": 2500,
+          "name": "move_left",
+          "imageUrl": "/songs/ymca/pictos/move_left.svg"
+        },
+        {
+          "id": "picto-3",
+          "timeMs": 15000,
+          "durationMs": 2500,
+          "name": "move_punch",
+          "imageUrl": "/songs/ymca/pictos/move_punch.svg"
+        },
+        {
+          "id": "picto-4",
+          "timeMs": 19000,
+          "durationMs": 2500,
+          "name": "move_right",
+          "imageUrl": "/songs/ymca/pictos/move_right.svg"
+        },
+        {
+          "id": "picto-5",
+          "timeMs": 23000,
+          "durationMs": 2500,
+          "name": "move_spin",
+          "imageUrl": "/songs/ymca/pictos/move_spin.svg"
+        },
+        {
+          "id": "picto-6",
+          "timeMs": 27000,
+          "durationMs": 2500,
+          "name": "move_up",
+          "imageUrl": "/songs/ymca/pictos/move_up.svg"
+        },
+        {
+          "id": "picto-7",
+          "timeMs": 31000,
+          "durationMs": 2500,
+          "name": "move_wave",
+          "imageUrl": "/songs/ymca/pictos/move_wave.svg"
+        }
+      ],
+      "goldMoves": [
+        {
+          "id": "gold-1",
+          "startMs": 38042,
+          "endMs": 39459,
+          "name": "Gold Move #1",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-2",
+          "startMs": 93305,
+          "endMs": 94722,
+          "name": "Gold Move #2",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-3",
+          "startMs": 123062,
+          "endMs": 124479,
+          "name": "Gold Move #3",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        },
+        {
+          "id": "gold-4",
+          "startMs": 235005,
+          "endMs": 236422,
+          "name": "Gold Move #4",
+          "expectedDirection": {
+            "x": 0.45,
+            "y": 0.88,
+            "z": 0.2
+          },
+          "minEnergy": 2.4
+        }
+      ],
+      "moveSpaceCurves": [],
+      "lyrics": []
+    }
+  ]
+}

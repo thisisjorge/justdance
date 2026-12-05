@@ -1,0 +1,3 @@
+# Evita subir arquivos locais pesados de public/songs/ ao Cloudflare Workers Assets (limite 25 MB).
+# Em produção na Cloudflare, todas as músicas são servidas via Cloudflare R2 (NEXT_PUBLIC_MEDIA_BASE_URL).
+songs/

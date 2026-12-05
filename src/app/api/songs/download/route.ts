@@ -1,4 +1,3 @@
-import { spawn } from "node:child_process";
 import path from "node:path";
 import { NextResponse } from "next/server";
 
@@ -37,10 +36,11 @@ function slugify(input: string): string {
     .slice(0, 48);
 }
 
-function runDownloadPipeline(
+async function runDownloadPipeline(
   args: string[],
   timeoutMs = 360000
 ): Promise<PipelineResult> {
+  const { spawn } = await import("node:child_process");
   return new Promise((resolve, reject) => {
     const scriptPath = path.join(
       process.cwd(),
@@ -105,6 +105,21 @@ function runDownloadPipeline(
 }
 
 export async function POST(req: Request) {
+  const isLocalDev =
+    process.env.NODE_ENV === "development" &&
+    !process.env.NEXT_PUBLIC_MEDIA_BASE_URL &&
+    !process.env.CF_PAGES;
+
+  if (!isLocalDev) {
+    return NextResponse.json(
+      {
+        error:
+          "O download automático do YouTube (Python/yt-dlp) está disponível apenas em desenvolvimento local (npm run dev). Baixe localmente e rode `npm run catalog:build && npm run sync:r2`.",
+      },
+      { status: 501 }
+    );
+  }
+
   try {
     const body = (await req.json()) as DownloadBody;
     const rawQuery = (body.query || "").trim();

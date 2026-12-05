@@ -2,6 +2,7 @@ import { promises as fs } from "fs";
 import path from "path";
 import zlib from "zlib";
 import { NextResponse } from "next/server";
+import staticCatalog from "@/data/catalog.json";
 import { parseMsmBuffer, type ParsedMsmMove } from "@/lib/ubiart/msmParser";
 import {
   extractBasenameNoExt,
@@ -369,6 +370,7 @@ async function parseSongFolder(
     poseTrackUrl: poseTrackFile
       ? `${toPublicSongUrl(folderName, poseTrackFile.relPath)}${videoVer}`
       : null,
+    dtapeUrl: dtapeFile ? toPublicSongUrl(folderName, dtapeFile.relPath) : null,
     hasPoseTrack: Boolean(poseTrackFile),
     hasRealUbiArtTape,
     hasMsmData: msmFiles.length > 0,
@@ -379,7 +381,51 @@ async function parseSongFolder(
   };
 }
 
+function prefixSongUrl(
+  url: string | null | undefined,
+  mediaBase: string
+): string | null {
+  if (!url) return null;
+  if (!mediaBase || /^https?:\/\//i.test(url)) return url;
+  if (url.startsWith("/")) return `${mediaBase}${url}`;
+  return `${mediaBase}/${url}`;
+}
+
+function hydrateCatalogSong(song: UbiArtSong, mediaBase: string): UbiArtSong {
+  return {
+    ...song,
+    coverUrl: prefixSongUrl(song.coverUrl, mediaBase),
+    videoUrl: prefixSongUrl(song.videoUrl, mediaBase) ?? song.videoUrl,
+    audioUrl: prefixSongUrl(song.audioUrl, mediaBase),
+    previewAudioUrl: prefixSongUrl(song.previewAudioUrl, mediaBase),
+    poseTrackUrl: prefixSongUrl(song.poseTrackUrl, mediaBase),
+    dtapeUrl: prefixSongUrl(song.dtapeUrl, mediaBase),
+    pictograms: (song.pictograms ?? []).map((p) => ({
+      ...p,
+      imageUrl: prefixSongUrl(p.imageUrl, mediaBase) ?? undefined,
+    })),
+  };
+}
+
 export async function GET() {
+  const mediaBase = (process.env.NEXT_PUBLIC_MEDIA_BASE_URL || "")
+    .trim()
+    .replace(/\/+$/, "");
+  const isDevLocal =
+    process.env.NODE_ENV === "development" && !mediaBase && !process.env.CF_PAGES;
+
+  // Em produção na Cloudflare (ou com NEXT_PUBLIC_MEDIA_BASE_URL ativo), serve do catálogo estático
+  if (!isDevLocal) {
+    const rawSongs = (staticCatalog.songs ?? []) as unknown as UbiArtSong[];
+    const songs = rawSongs.map((s) => hydrateCatalogSong(s, mediaBase));
+    return NextResponse.json({
+      songs,
+      songsDir: mediaBase || "catalog.json",
+      count: songs.length,
+      localToolsAvailable: false,
+    });
+  }
+
   const songsRoot = path.join(process.cwd(), "public", "songs");
 
   try {
@@ -395,16 +441,30 @@ export async function GET() {
     );
     const songs = parsed.filter((s): s is UbiArtSong => s !== null);
 
+    if (songs.length === 0 && Array.isArray(staticCatalog.songs)) {
+      const fallbackSongs = (
+        staticCatalog.songs as unknown as UbiArtSong[]
+      ).map((s) => hydrateCatalogSong(s, mediaBase));
+      return NextResponse.json({
+        songs: fallbackSongs,
+        songsDir: "catalog.json",
+        count: fallbackSongs.length,
+        localToolsAvailable: true,
+      });
+    }
+
     return NextResponse.json({
       songs,
       songsDir: "public/songs",
       count: songs.length,
+      localToolsAvailable: true,
     });
   } catch (err) {
     return NextResponse.json(
       {
         songs: [],
         songsDir: "public/songs",
+        localToolsAvailable: true,
         error:
           err instanceof Error ? err.message : "Falha ao escanear public/songs",
       },

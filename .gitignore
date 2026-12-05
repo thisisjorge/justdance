@@ -4,8 +4,10 @@
 .pnp.*
 .yarn/*
 
-# Next.js
+# Next.js & Cloudflare OpenNext
 /.next/
+/.open-next/
+/.wrangler/
 /out/
 /build
 
@@ -35,11 +37,15 @@ __pycache__/
 .venv/
 venv/
 
-# Heavy song media files (>100MB GitHub limit; re-downloaded via scripts/download-and-process.py)
+# Heavy song media files (served via Cloudflare R2 in production; local via scripts/download-and-process.py)
 public/songs/**/*.mp4
 public/songs/**/*.webm
 public/songs/**/*.mp3
 public/songs/**/*.ogg
 public/songs/**/*.wav
+public/songs/**/*.jpg
+public/songs/**/*.jpeg
+public/songs/**/*.png
+public/songs/**/*.webp
 public/songs/**/.trim_*
 public/songs/**/.redownload*

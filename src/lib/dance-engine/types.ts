@@ -176,6 +176,7 @@ export interface UbiArtSong {
   audioUrl: string | null;
   previewAudioUrl: string | null;
   poseTrackUrl?: string | null;
+  dtapeUrl?: string | null;
   hasPoseTrack?: boolean;
   /** true apenas quando a pasta possui arquivos UbiArt originais (.dtape.ckd / .ktape.ckd / .msm) */
   hasRealUbiArtTape?: boolean;
