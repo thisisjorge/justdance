@@ -8,6 +8,9 @@
     "directory": ".open-next/assets",
     "binding": "ASSETS"
   },
+  "vars": {
+    "NEXT_PUBLIC_MEDIA_BASE_URL": "https://pub-473147994a154c559422658fb20e610a.r2.dev"
+  },
   "observability": {
     "enabled": true
   }

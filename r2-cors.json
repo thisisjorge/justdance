@@ -1,19 +1,23 @@
-[
-  {
-    "AllowedOrigins": ["*"],
-    "AllowedMethods": ["GET", "HEAD"],
-    "AllowedHeaders": [
-      "Range",
-      "If-None-Match",
-      "If-Modified-Since",
-      "Content-Type"
-    ],
-    "ExposeHeaders": [
-      "Accept-Ranges",
-      "Content-Range",
-      "Content-Length",
-      "ETag"
-    ],
-    "MaxAgeSeconds": 86400
-  }
-]
+{
+  "rules": [
+    {
+      "allowed": {
+        "origins": ["*"],
+        "methods": ["GET", "HEAD"],
+        "headers": [
+          "Range",
+          "If-None-Match",
+          "If-Modified-Since",
+          "Content-Type"
+        ]
+      },
+      "exposeHeaders": [
+        "Accept-Ranges",
+        "Content-Range",
+        "Content-Length",
+        "ETag"
+      ],
+      "maxAgeSeconds": 86400
+    }
+  ]
+}
